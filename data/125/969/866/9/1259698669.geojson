@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.08302,35.00493,-6.04302,35.04493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8248211126469: \"5b5fa04b-ccf6-4665-98d6-aa0425e6f1c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2550516
+        "gn:id":2550516,
+        "ovtr:id":"5b5fa04b-ccf6-4665-98d6-aa0425e6f1c7"
     },
     "wof:country":"MA",
     "wof:geomhash":"a45c9ec3869b732a34702d5859dc0af7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1259698669,
-    "wof:lastmodified":1669161365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brakfa",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

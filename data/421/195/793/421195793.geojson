@@ -14,6 +14,12 @@
     "lbl:longitude":-9.536807,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8482889366124: \"fb6c0215-c509-4efc-bc23-bda73f5c2efc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:concordances":{
         "gn:id":2532432,
         "gp:id":1540069,
+        "ovtr:id":"fb6c0215-c509-4efc-bc23-bda73f5c2efc",
         "qs_pg:id":911099
     },
     "wof:country":"MA",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":421195793,
-    "wof:lastmodified":1669164802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Souk El Had du Draa",
     "wof:parent_id":890453939,
     "wof:placetype":"locality",

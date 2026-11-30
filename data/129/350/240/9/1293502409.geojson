@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.89189,35.68689,-5.85189,35.72689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689820844897: \"7e24576c-b5fb-49a7-b2b6-8cf628f3d732\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2572147
+        "gn:id":2572147,
+        "ovtr:id":"7e24576c-b5fb-49a7-b2b6-8cf628f3d732"
     },
     "wof:country":"MA",
     "wof:geomhash":"fa3714cdcc1f1a086b13722f36b708dc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293502409,
-    "wof:lastmodified":1669161581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Badrioune",
     "wof:parent_id":1108784783,
     "wof:placetype":"locality",

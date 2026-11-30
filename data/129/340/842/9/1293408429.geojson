@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.4263,30.00689,-9.3863,30.04689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8193715219787: \"589a4b67-14fd-4893-af8d-88dccdf45cf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527955
+        "gn:id":2527955,
+        "ovtr:id":"589a4b67-14fd-4893-af8d-88dccdf45cf3"
     },
     "wof:country":"MA",
     "wof:geomhash":"4953faa355454eb5f40a544ccc2d4142",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293408429,
-    "wof:lastmodified":1669156275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tine Abdellah Ou Hammou",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

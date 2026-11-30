@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.87,30.38,-5.83,30.42",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8737501657187: \"5836076f-42c9-410b-aafb-1f4319799e1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527337
+        "gn:id":2527337,
+        "ovtr:id":"5836076f-42c9-410b-aafb-1f4319799e1c"
     },
     "wof:country":"MA",
     "wof:geomhash":"6d6fe5b648e6379715d7c2b65ee77e35",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277089273,
-    "wof:lastmodified":1669157506,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tissergat",
     "wof:parent_id":890424149,
     "wof:placetype":"locality",

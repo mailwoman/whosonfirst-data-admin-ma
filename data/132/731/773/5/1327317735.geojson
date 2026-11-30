@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.91733,30.81474,-7.87733,30.85474",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8245943457470: \"9946bfa3-f875-437c-b350-d15dcd3741bd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11147951
+        "gn:id":11147951,
+        "ovtr:id":"9946bfa3-f875-437c-b350-d15dcd3741bd"
     },
     "wof:country":"MA",
     "wof:geomhash":"56343d48c91f09b738b7d38b5453c03c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327317735,
-    "wof:lastmodified":1669160603,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timitart",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

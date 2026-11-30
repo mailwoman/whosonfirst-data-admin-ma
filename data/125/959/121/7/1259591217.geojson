@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.07557,34.99263,-3.03557,35.03263",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975006948358: \"1da3316d-a56a-47a7-bc23-9401de9ff3dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10999594
+        "gn:id":10999594,
+        "ovtr:id":"1da3316d-a56a-47a7-bc23-9401de9ff3dc"
     },
     "wof:country":"MA",
     "wof:geomhash":"49bfff82c01de7ab08c60b44af837243",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259591217,
-    "wof:lastmodified":1669159972,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iqeddourene",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.34183,30.38146,-9.30183,30.42146",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703159149183: \"97ebe7da-1e44-4ea6-98b6-e1af4f9bb402\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10869472
+        "gn:id":10869472,
+        "ovtr:id":"97ebe7da-1e44-4ea6-98b6-e1af4f9bb402"
     },
     "wof:country":"MA",
     "wof:geomhash":"abbe707da3bb25d65c4fb6f99ab7c089",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360274689,
-    "wof:lastmodified":1669160519,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamlalt",
     "wof:parent_id":890429093,
     "wof:placetype":"locality",

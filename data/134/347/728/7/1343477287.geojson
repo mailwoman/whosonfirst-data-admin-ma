@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.49718,31.81505,-5.45718,31.85505",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028150485915: \"646b75ba-3b57-4906-bc34-1c4c660557c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526726
+        "gn:id":2526726,
+        "ovtr:id":"646b75ba-3b57-4906-bc34-1c4c660557c5"
     },
     "wof:country":"MA",
     "wof:geomhash":"60c04b99dfa1293356b406200c6cd13f",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1343477287,
-    "wof:lastmodified":1669157548,
+    "wof:lastmodified":1796066469,
     "wof:name":"Toumliline",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

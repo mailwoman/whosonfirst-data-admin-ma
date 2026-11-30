@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.54362,29.78855,-8.50362,29.82855",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286202739663: \"367b60c3-4bb6-4999-8113-5b5980c2271a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130991
+        "gn:id":11130991,
+        "ovtr:id":"367b60c3-4bb6-4999-8113-5b5980c2271a"
     },
     "wof:country":"MA",
     "wof:geomhash":"4e5a62bc040e16fb2abc8f6e79057fda",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209905481,
-    "wof:lastmodified":1669164495,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tagnart",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

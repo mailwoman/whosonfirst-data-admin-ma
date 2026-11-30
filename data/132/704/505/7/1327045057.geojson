@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.65169,30.69436,-9.61169,30.73436",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867676439220: \"ea6aea6d-6901-4fbc-b085-1c0a70dc5796\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2568127
+        "gn:id":2568127,
+        "ovtr:id":"ea6aea6d-6901-4fbc-b085-1c0a70dc5796"
     },
     "wof:country":"MA",
     "wof:geomhash":"6886e7a94abdfdcde08b98d818b66f29",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327045057,
-    "wof:lastmodified":1669160655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Jiitakoul",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

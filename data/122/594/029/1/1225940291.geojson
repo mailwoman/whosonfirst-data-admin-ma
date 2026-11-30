@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.14822,30.13868,-9.10822,30.17868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172220098642: \"684a0ce1-af48-438c-b2ef-4759fa30eade\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131258
+        "gn:id":11131258,
+        "ovtr:id":"684a0ce1-af48-438c-b2ef-4759fa30eade"
     },
     "wof:country":"MA",
     "wof:geomhash":"b830c3a875b48ff4758ce0c0655e3bee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225940291,
-    "wof:lastmodified":1669160753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imouchchjoun",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

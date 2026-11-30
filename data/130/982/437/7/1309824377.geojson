@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.56461,30.45981,-9.52461,30.49981",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8290651116605: \"de688307-39c7-4b12-8620-4bdd7043e242\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8542162
+        "gn:id":8542162,
+        "ovtr:id":"de688307-39c7-4b12-8620-4bdd7043e242"
     },
     "wof:country":"MA",
     "wof:geomhash":"f0d16f37d3fad97db49a2327af095efd",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1309824377,
-    "wof:lastmodified":1669160943,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taourirt",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

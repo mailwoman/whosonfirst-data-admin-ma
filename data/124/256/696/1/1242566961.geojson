@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.35047,30.03534,-9.31047,30.07534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8585053929594: \"410c4ec1-5245-45e5-8504-86cbf3964396\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945492
+        "gn:id":10945492,
+        "ovtr:id":"410c4ec1-5245-45e5-8504-86cbf3964396"
     },
     "wof:country":"MA",
     "wof:geomhash":"ebb16b9523ec9015f8585e94b7bf84b6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242566961,
-    "wof:lastmodified":1669160807,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bizourane",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

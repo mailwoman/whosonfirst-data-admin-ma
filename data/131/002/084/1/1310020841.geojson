@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.33968,31.57228,-6.29968,31.61228",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619833233868: \"dc9be260-2661-4c94-b392-4aedd1d5d879\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527624
+        "gn:id":2527624,
+        "ovtr:id":"dc9be260-2661-4c94-b392-4aedd1d5d879"
     },
     "wof:country":"MA",
     "wof:geomhash":"460a00935b01e7b2639f77daf2ccdf10",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1310020841,
-    "wof:lastmodified":1669157706,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tighremt n'Ait Ahmed",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

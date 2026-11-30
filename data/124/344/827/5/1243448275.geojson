@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.06093,30.1039,-9.02093,30.1439",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148243721773: \"e1662761-89b8-4fea-a5ab-3e4c805f3f86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131393
+        "gn:id":11131393,
+        "ovtr:id":"e1662761-89b8-4fea-a5ab-3e4c805f3f86"
     },
     "wof:country":"MA",
     "wof:geomhash":"6b6f74bf2e0201d2eb64eb199c5c5c73",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1243448275,
-    "wof:lastmodified":1669156244,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taourirt n' Ait bou Laich",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

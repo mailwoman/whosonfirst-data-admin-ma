@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.14875,30.29036,-7.10875,30.33036",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539841566979: \"51636167-867a-4ae4-b63a-1809c9c0c3d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2596520
+        "gn:id":2596520,
+        "ovtr:id":"51636167-867a-4ae4-b63a-1809c9c0c3d7"
     },
     "wof:country":"MA",
     "wof:geomhash":"8f1a9e0548174461d61edb63e3896360",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259702205,
-    "wof:lastmodified":1669164524,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imi n'Oumacha",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.10835,35.04938,-6.06835,35.08938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717044292599: \"cd1ec715-2f45-4858-979a-4689aad01ce5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2550749
+        "gn:id":2550749,
+        "ovtr:id":"cd1ec715-2f45-4858-979a-4689aad01ce5"
     },
     "wof:country":"MA",
     "wof:geomhash":"b601c9c780f61d4be4e375958c6f44c5",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1293010985,
-    "wof:lastmodified":1669161240,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laouamra",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

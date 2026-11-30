@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.08929,30.65185,-7.04929,30.69185",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591502437614: \"0a273d2c-13ab-49fb-a0b0-f374f611fa30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2531557
+        "gn:id":2531557,
+        "ovtr:id":"0a273d2c-13ab-49fb-a0b0-f374f611fa30"
     },
     "wof:country":"MA",
     "wof:geomhash":"296595dcc144b5bf36bca41aa3c5a845",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1210031295,
-    "wof:lastmodified":1669157696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tagangout",
     "wof:parent_id":1108784843,
     "wof:placetype":"locality",

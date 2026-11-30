@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.36541,31.64914,-8.32541,31.68914",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792321490159: \"e7895b0d-f0e6-4f52-bd51-3547733d69b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2532707
+        "gn:id":2532707,
+        "ovtr:id":"e7895b0d-f0e6-4f52-bd51-3547733d69b2"
     },
     "wof:country":"MA",
     "wof:geomhash":"5f99fbfcc972a9ba7e5259c0b50b3bab",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293607555,
-    "wof:lastmodified":1669159581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Zouine",
     "wof:parent_id":1108784829,
     "wof:placetype":"locality",

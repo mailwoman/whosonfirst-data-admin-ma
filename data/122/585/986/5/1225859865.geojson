@@ -27,6 +27,12 @@
     "lbl:bbox":"-10.86563,28.48311,-10.82563,28.52311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8905549093248: \"5c6d37d9-2f90-40e3-a7db-37c590aafe52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2571666
+        "gn:id":2571666,
+        "ovtr:id":"5c6d37d9-2f90-40e3-a7db-37c590aafe52"
     },
     "wof:country":"MA",
     "wof:geomhash":"020f6026dae27757ea0e851628de3ac0",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1225859865,
-    "wof:lastmodified":1669158561,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain Kerma",
     "wof:parent_id":1108784815,
     "wof:placetype":"locality",

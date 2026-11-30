@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.03521,35.11129,-2.99521,35.15129",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8131641046543: \"7adbf317-6193-453f-813f-b99eb0b6d5ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10961214
+        "gn:id":10961214,
+        "ovtr:id":"7adbf317-6193-453f-813f-b99eb0b6d5ee"
     },
     "wof:country":"MA",
     "wof:geomhash":"d711bc189eb64e59d9fa8716aa0bf69a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343264143,
-    "wof:lastmodified":1669159756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Laassara",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.97875,31.27123,-4.93875,31.31123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703209179263: \"1487c0bf-047d-4319-a478-cc8b4d5b6b1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2556890
+        "gn:id":2556890,
+        "ovtr:id":"1487c0bf-047d-4319-a478-cc8b4d5b6b1c"
     },
     "wof:country":"MA",
     "wof:geomhash":"d7c5660eb4facdb175994012c7e61985",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209830365,
-    "wof:lastmodified":1669157526,
+    "wof:lastmodified":1796066469,
     "wof:name":"Assemane",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

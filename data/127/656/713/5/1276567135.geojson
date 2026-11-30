@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.90921,30.21653,-7.86921,30.25653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8088859640745: \"1a4b590b-603f-4b2a-8205-35553aec3a4e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2545703
+        "gn:id":2545703,
+        "ovtr:id":"1a4b590b-603f-4b2a-8205-35553aec3a4e"
     },
     "wof:country":"MA",
     "wof:geomhash":"a1bf8836b849ce93286044331ea79393",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276567135,
-    "wof:lastmodified":1669160691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ighir-n-Oumalloul",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

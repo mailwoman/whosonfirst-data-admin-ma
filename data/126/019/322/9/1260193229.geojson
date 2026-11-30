@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.01098,29.73883,-8.97098,29.77883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644253734703: \"c510d8bc-341b-4b2c-9aef-54850a69495e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2552240
+        "gn:id":2552240,
+        "ovtr:id":"c510d8bc-341b-4b2c-9aef-54850a69495e"
     },
     "wof:country":"MA",
     "wof:geomhash":"786701c0d2910b66cea1b0728a8561f9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260193229,
-    "wof:lastmodified":1669161021,
+    "wof:lastmodified":1796066469,
     "wof:name":"Diymlaln",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

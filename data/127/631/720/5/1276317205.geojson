@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.09212,29.97974,-9.05212,30.01974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8804986439264: \"478543ef-8506-4384-b99b-ea27425e94c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131346
+        "gn:id":11131346,
+        "ovtr:id":"478543ef-8506-4384-b99b-ea27425e94c7"
     },
     "wof:country":"MA",
     "wof:geomhash":"b9b6b0c829cb2e843d721bf5802db088",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276317205,
-    "wof:lastmodified":1669160794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agadir Ouaringarf",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

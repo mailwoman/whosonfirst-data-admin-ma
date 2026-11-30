@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.30799,33.94516,-5.26799,33.98516",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8763832648503: \"0f40006d-4c8c-48d7-a8f6-85f3fe036e42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2553278
+        "gn:id":2553278,
+        "ovtr:id":"0f40006d-4c8c-48d7-a8f6-85f3fe036e42"
     },
     "wof:country":"MA",
     "wof:geomhash":"fe4eaaad63867391e4219c0aeccaaf9f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293019327,
-    "wof:lastmodified":1669158414,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Ain Chkef",
     "wof:parent_id":1108784789,
     "wof:placetype":"locality",

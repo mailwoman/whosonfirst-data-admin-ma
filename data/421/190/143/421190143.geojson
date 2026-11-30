@@ -9,11 +9,19 @@
     "geom:bbox":"-5.078619,33.97125,-4.937726,34.076345",
     "geom:latitude":34.026023,
     "geom:longitude":-5.009151,
+    "gn:population":1191905,
     "iso:country":"MA",
     "lbl:latitude":34.036996,
     "lbl:longitude":-5.002923,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2548885: \"1191905\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/2548885"
+        }
+    ],
     "mps:latitude":34.026636,
     "mps:longitude":-5.014799,
     "mz:hierarchy_label":1,
@@ -491,6 +499,7 @@
         "quattroshapes"
     ],
     "src:lbl_centroid":"whosonfirst",
+    "src:population":"geonames",
     "wof:belongsto":[
         102191573,
         85632693,
@@ -528,11 +537,13 @@
         }
     ],
     "wof:id":421190143,
-    "wof:lastmodified":1690938933,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Fes-Ville-Nouvelle",
     "wof:parent_id":890454333,
     "wof:placetype":"locality",
+    "wof:population":1191905,
+    "wof:population_rank":12,
     "wof:repo":"whosonfirst-data-admin-ma",
     "wof:superseded_by":[],
     "wof:supersedes":[

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.9624,35.55873,-5.9224,35.59873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8891354916038: \"92879d06-2085-4f87-be9e-28bc38f7f829\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560923
+        "gn:id":2560923,
+        "ovtr:id":"92879d06-2085-4f87-be9e-28bc38f7f829"
     },
     "wof:country":"MA",
     "wof:geomhash":"9327a529f2aaa25ac5e1db054ebd1a7e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293303077,
-    "wof:lastmodified":1669161566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain Ben Amar",
     "wof:parent_id":1108784783,
     "wof:placetype":"locality",

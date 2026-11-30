@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.79046,34.92586,-2.75046,34.96586",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8437362381686: \"aa50c57d-546a-4c79-af4d-6411ab31eb77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2539999
+        "gn:id":2539999,
+        "ovtr:id":"aa50c57d-546a-4c79-af4d-6411ab31eb77"
     },
     "wof:country":"MA",
     "wof:geomhash":"dbbc846163cdc29de01726fb1cce2368",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310016111,
-    "wof:lastmodified":1669159744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Bou Ziane",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

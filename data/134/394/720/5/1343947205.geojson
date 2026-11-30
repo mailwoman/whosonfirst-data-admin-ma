@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.51053,29.98403,-8.47053,30.02403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8456502371448: \"60a26ed2-10f6-46d2-b039-85ecf23b2a0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11143762
+        "gn:id":11143762,
+        "ovtr:id":"60a26ed2-10f6-46d2-b039-85ecf23b2a0a"
     },
     "wof:country":"MA",
     "wof:geomhash":"a6a5b184933ba218349851b5ec45dedd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343947205,
-    "wof:lastmodified":1669160565,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiwardiwine",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

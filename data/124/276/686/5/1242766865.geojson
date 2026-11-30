@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.58405,30.13363,-9.54405,30.17363",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8868459057993: \"f489b35c-be30-46b1-b45d-c1f667f574b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945271
+        "gn:id":10945271,
+        "ovtr:id":"f489b35c-be30-46b1-b45d-c1f667f574b5"
     },
     "wof:country":"MA",
     "wof:geomhash":"e785bfbea8c14ead5f089f4fb6222f40",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242766865,
-    "wof:lastmodified":1669160973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Bayda",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

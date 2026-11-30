@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.96511,35.45718,-5.92511,35.49718",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8050291132818: \"a5bf42ce-8499-4cdd-a055-6e2cbb8ef4f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2547663
+        "gn:id":2547663,
+        "ovtr:id":"a5bf42ce-8499-4cdd-a055-6e2cbb8ef4f6"
     },
     "wof:country":"MA",
     "wof:geomhash":"2efa63d33c9850f2e0d7ba3934daf9c5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293497877,
-    "wof:lastmodified":1669161356,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lahranyine",
     "wof:parent_id":1108784783,
     "wof:placetype":"locality",

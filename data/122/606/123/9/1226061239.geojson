@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.44078,32.2497,-3.40078,32.2897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8465146632217: \"4130bafc-1fed-46be-a91f-44f724c75209\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559993
+        "gn:id":2559993,
+        "ovtr:id":"4130bafc-1fed-46be-a91f-44f724c75209"
     },
     "wof:country":"MA",
     "wof:geomhash":"c09ca2c11a444c32024bfff5ff879fbc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226061239,
-    "wof:lastmodified":1669159758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayt Fdouli",
     "wof:parent_id":1108784825,
     "wof:placetype":"locality",

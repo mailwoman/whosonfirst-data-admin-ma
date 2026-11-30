@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.46481,30.00038,-9.42481,30.04038",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253277571451: \"3045f7ef-0bf2-4e2c-a382-7ca93038ec14\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945437
+        "gn:id":10945437,
+        "ovtr:id":"3045f7ef-0bf2-4e2c-a382-7ca93038ec14"
     },
     "wof:country":"MA",
     "wof:geomhash":"a4623d54fc161b91426929bca92fa80f",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1344152643,
-    "wof:lastmodified":1669156230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Laasri",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

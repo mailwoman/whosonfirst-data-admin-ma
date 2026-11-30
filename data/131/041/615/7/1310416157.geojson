@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.42177,34.7306,-4.38177,34.7706",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235311387413: \"7f5c19ac-d1b3-41ee-9b6b-f9193c8060e6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2531890
+        "gn:id":2531890,
+        "ovtr:id":"7f5c19ac-d1b3-41ee-9b6b-f9193c8060e6"
     },
     "wof:country":"MA",
     "wof:geomhash":"d30de55ee4f110dab7ca2c21bafc06c5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310416157,
-    "wof:lastmodified":1669161687,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tafournouth",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

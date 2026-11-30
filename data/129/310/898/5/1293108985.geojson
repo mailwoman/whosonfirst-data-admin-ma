@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.11269,30.94934,-7.07269,30.98934",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600269489646: \"347c9120-9928-41b1-af33-d78e566e05ef\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529237
+        "gn:id":2529237,
+        "ovtr:id":"347c9120-9928-41b1-af33-d78e566e05ef"
     },
     "wof:country":"MA",
     "wof:geomhash":"20f49b2654c58a3ad1ddd00aee452b7a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293108985,
-    "wof:lastmodified":1669157716,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazantout",
     "wof:parent_id":1108784843,
     "wof:placetype":"locality",

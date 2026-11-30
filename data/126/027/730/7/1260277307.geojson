@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.15944,30.05694,-9.11944,30.09694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746757003788: \"58d4fd22-8094-4993-9466-7301d061ae9e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131171
+        "gn:id":11131171,
+        "ovtr:id":"58d4fd22-8094-4993-9466-7301d061ae9e"
     },
     "wof:country":"MA",
     "wof:geomhash":"7c81e847f842b6572566dce97af82bf1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260277307,
-    "wof:lastmodified":1669160930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anou Amrane",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

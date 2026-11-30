@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.02455,35.15627,-5.98455,35.19627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976299125127: \"49f6c47b-993f-4bfc-abd2-a2beab1de25c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10933646
+        "gn:id":10933646,
+        "ovtr:id":"49f6c47b-993f-4bfc-abd2-a2beab1de25c"
     },
     "wof:country":"MA",
     "wof:geomhash":"6614a9a9ccdfdb4567b8f8a943815a3e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293887111,
-    "wof:lastmodified":1669161596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Labghadda",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

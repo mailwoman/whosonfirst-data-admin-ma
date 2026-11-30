@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.70581,31.02388,-8.66581,31.06388",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8638194066886: \"c63947c2-3216-4f34-bb97-8b66556c8cc0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2530410
+        "gn:id":2530410,
+        "ovtr:id":"c63947c2-3216-4f34-bb97-8b66556c8cc0"
     },
     "wof:country":"MA",
     "wof:geomhash":"89a30260cf102f0bd57d2b5b555c489f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276892411,
-    "wof:lastmodified":1669158892,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamzgourt",
     "wof:parent_id":890440847,
     "wof:placetype":"locality",

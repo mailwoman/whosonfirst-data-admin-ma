@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.04583,35.25495,-3.00583,35.29495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570729114776: \"916c26d6-2297-479a-8a37-f25d5ea3c8e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2543085
+        "gn:id":2543085,
+        "ovtr:id":"916c26d6-2297-479a-8a37-f25d5ea3c8e8"
     },
     "wof:country":"MA",
     "wof:geomhash":"9b38aa0c6e2059441fd1d5c479d9313c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209121069,
-    "wof:lastmodified":1669159730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mallatcha",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

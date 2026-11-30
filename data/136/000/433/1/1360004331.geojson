@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.00893,31.53182,-7.96893,31.57182",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8907177054472: \"4c2402ae-844a-4afd-a9a4-7c505f79b8e1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2550399
+        "gn:id":2550399,
+        "ovtr:id":"4c2402ae-844a-4afd-a9a4-7c505f79b8e1"
     },
     "wof:country":"MA",
     "wof:geomhash":"ec3b5181c55ab2c766c7d8d1c833e6e2",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360004331,
-    "wof:lastmodified":1669159031,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Gouassem",
     "wof:parent_id":1108784829,
     "wof:placetype":"locality",

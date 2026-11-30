@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.53816,30.57364,-9.49816,30.61364",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814653833640: \"bb5ad157-b309-4899-80c3-3d4ce3278cb3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529842
+        "gn:id":2529842,
+        "ovtr:id":"bb5ad157-b309-4899-80c3-3d4ce3278cb3"
     },
     "wof:country":"MA",
     "wof:geomhash":"d5626ac848044c19966ff7e9bce330a8",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327246397,
-    "wof:lastmodified":1669160680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarhat Ou Annkerim",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

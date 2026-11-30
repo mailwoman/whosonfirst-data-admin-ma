@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.17076,30.46136,-9.13076,30.50136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544976594666: \"9702f1e2-98a4-4dd1-b833-e37d566fe366\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131469
+        "gn:id":11131469,
+        "ovtr:id":"9702f1e2-98a4-4dd1-b833-e37d566fe366"
     },
     "wof:country":"MA",
     "wof:geomhash":"1444361d1efc7972ac74a429e6a2d69c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293373987,
-    "wof:lastmodified":1669160608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait El Rhezal",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.98846,30.89631,-8.94846,30.93631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617315646800: \"aa064bbc-d846-427a-b68f-684f2720cea2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10912068
+        "gn:id":10912068,
+        "ovtr:id":"aa064bbc-d846-427a-b68f-684f2720cea2"
     },
     "wof:country":"MA",
     "wof:geomhash":"8b95b360c264fe70cdccfe04d5eb5952",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276212569,
-    "wof:lastmodified":1669159105,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ameslane",
     "wof:parent_id":890440847,
     "wof:placetype":"locality",

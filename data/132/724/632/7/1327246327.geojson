@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.90532,29.99099,-8.86532,30.03099",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491976939574: \"82ee674b-9ef6-430d-b1e2-df39a92c5fbf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2530021
+        "gn:id":2530021,
+        "ovtr:id":"82ee674b-9ef6-430d-b1e2-df39a92c5fbf"
     },
     "wof:country":"MA",
     "wof:geomhash":"8fc0fa3fec935f8863e0a4a32bf208c4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1327246327,
-    "wof:lastmodified":1669160663,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tawrirt-n-Bounihi",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

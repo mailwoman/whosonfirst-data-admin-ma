@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.22488,35.11651,-3.18488,35.15651",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8017279832122: \"31b40b0b-f627-45ec-8bda-4e72a2873d65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2550970
+        "gn:id":2550970,
+        "ovtr:id":"31b40b0b-f627-45ec-8bda-4e72a2873d65"
     },
     "wof:country":"MA",
     "wof:geomhash":"c4d7d09c41281e326535f6d36e80273a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343280479,
-    "wof:lastmodified":1669159785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iaoudayene",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

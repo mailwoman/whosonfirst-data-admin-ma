@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.0964,35.18295,-3.0564,35.22295",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691178961824: \"31fa73c1-dc0b-45dc-a6bc-6677eff03e17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10961112
+        "gn:id":10961112,
+        "ovtr:id":"31fa73c1-dc0b-45dc-a6bc-6677eff03e17"
     },
     "wof:country":"MA",
     "wof:geomhash":"e1a86687c5f9f30867398083eb41cbe0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276126471,
-    "wof:lastmodified":1669159798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aghil Ou Medghar",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

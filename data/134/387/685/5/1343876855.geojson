@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.99946,31.09239,-4.95946,31.13239",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8367004181626: \"4dde3717-0ee8-411d-80b6-5dfa93f36944\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526115
+        "gn:id":2526115,
+        "ovtr:id":"4dde3717-0ee8-411d-80b6-5dfa93f36944"
     },
     "wof:country":"MA",
     "wof:geomhash":"8f7dcba1da385aa59e33149ad9f32142",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343876855,
-    "wof:lastmodified":1669157598,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayt Zegane",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

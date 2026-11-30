@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.45235,31.46171,-7.41235,31.50171",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8829847673091: \"15bbb0ff-200b-4f4b-9170-de17f3da8122\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526876
+        "gn:id":2526876,
+        "ovtr:id":"15bbb0ff-200b-4f4b-9170-de17f3da8122"
     },
     "wof:country":"MA",
     "wof:geomhash":"d56d6d1fa1f3a8c20025dc8a65af82bc",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259872981,
-    "wof:lastmodified":1669159475,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tafliht",
     "wof:parent_id":1108784801,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.41847,35.03658,-3.37847,35.07658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8124551599339: \"b81f400f-257c-4167-a384-aee2f45c2f0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -59,7 +65,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11092746
+        "gn:id":11092746,
+        "ovtr:id":"b81f400f-257c-4167-a384-aee2f45c2f0d"
     },
     "wof:country":"MA",
     "wof:geomhash":"0d7f81f15cf11b7c32c019fc880c3fbe",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1243466205,
-    "wof:lastmodified":1669159928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taghzout",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

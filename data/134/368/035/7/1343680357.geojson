@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.64433,30.66629,-5.60433,30.70629",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8664579773299: \"21d5079f-2e5f-4918-ba01-661e030798b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559336
+        "gn:id":2559336,
+        "ovtr:id":"21d5079f-2e5f-4918-ba01-661e030798b1"
     },
     "wof:country":"MA",
     "wof:geomhash":"87a67119ed242472fccd0d9f38233c98",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343680357,
-    "wof:lastmodified":1669157753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Ouazik",
     "wof:parent_id":890424149,
     "wof:placetype":"locality",

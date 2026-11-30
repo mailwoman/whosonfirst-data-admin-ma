@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.746,34.93822,-5.706,34.97822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792510819652: \"303a9865-25ef-405e-ba5a-e55bec1b3e79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560876
+        "gn:id":2560876,
+        "ovtr:id":"303a9865-25ef-405e-ba5a-e55bec1b3e79"
     },
     "wof:country":"MA",
     "wof:geomhash":"c84675931d9fd86f88ce588054dd994e",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1327352123,
-    "wof:lastmodified":1669161584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Ain Lehjal",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.70276,35.1232,-4.66276,35.1632",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546641039108: \"594814ad-f4f7-4f76-a300-7d872c0020cb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11068394
+        "gn:id":11068394,
+        "ovtr:id":"594814ad-f4f7-4f76-a300-7d872c0020cb"
     },
     "wof:country":"MA",
     "wof:geomhash":"d5d05c9d4be212ece5e6e637401a785c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327137803,
-    "wof:lastmodified":1669161596,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Chettab",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

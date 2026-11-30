@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.0441,35.21681,-5.0041,35.25681",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8910750576734: \"6e9268fa-2f8c-4f59-b132-f4801a44e075\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557085
+        "gn:id":2557085,
+        "ovtr:id":"6e9268fa-2f8c-4f59-b132-f4801a44e075"
     },
     "wof:country":"MA",
     "wof:geomhash":"ed54a868f37744f54dad337819a415e4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276558077,
-    "wof:lastmodified":1669161364,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asenoual",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

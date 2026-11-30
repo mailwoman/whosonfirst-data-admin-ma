@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.41338,32.22375,-4.37338,32.26375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912583286202: \"79976c03-c54f-43e4-9a75-3bf7554dd64f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2544511
+        "gn:id":2544511,
+        "ovtr:id":"79976c03-c54f-43e4-9a75-3bf7554dd64f"
     },
     "wof:country":"MA",
     "wof:geomhash":"2ba882b5d42cdd80b49cf9092ffbe7ed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259702143,
-    "wof:lastmodified":1669157629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kerrandou",
     "wof:parent_id":1108784795,
     "wof:placetype":"locality",

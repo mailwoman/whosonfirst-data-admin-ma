@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.61685,35.32685,-5.57685,35.36685",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8717317561569: \"f1dd99e0-37c5-45c8-8855-a356a3e478a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560840
+        "gn:id":2560840,
+        "ovtr:id":"f1dd99e0-37c5-45c8-8855-a356a3e478a9"
     },
     "wof:country":"MA",
     "wof:geomhash":"b53953b1a3bba2f191581c1d06fd0de8",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260300307,
-    "wof:lastmodified":1669161430,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Ain Ouhbar",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

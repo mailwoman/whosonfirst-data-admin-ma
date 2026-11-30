@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.20572,29.99598,-9.16572,30.03598",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108027258769: \"fdc07cc6-dd82-43d7-90c3-b612c4d92502\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131211
+        "gn:id":11131211,
+        "ovtr:id":"fdc07cc6-dd82-43d7-90c3-b612c4d92502"
     },
     "wof:country":"MA",
     "wof:geomhash":"84ef44b5dd75af12b9021bad1cd8cab0",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1293281557,
-    "wof:lastmodified":1669156237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Igrirdene",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

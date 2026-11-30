@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.84737,30.24615,-7.80737,30.28615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8259146952542: \"3a6882e6-c9f6-4309-881d-449845d4ca4d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527921
+        "gn:id":2527921,
+        "ovtr:id":"3a6882e6-c9f6-4309-881d-449845d4ca4d"
     },
     "wof:country":"MA",
     "wof:geomhash":"803bcc25a4f45fac286c920b445551fc",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242884455,
-    "wof:lastmodified":1669160971,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ti-n-Maliz",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

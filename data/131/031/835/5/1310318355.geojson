@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.55713,35.66615,-5.51713,35.70615",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8785177710351: \"1982bb1e-c0c8-4ff3-a9b8-d7a51261ce6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10955241
+        "gn:id":10955241,
+        "ovtr:id":"1982bb1e-c0c8-4ff3-a9b8-d7a51261ce6e"
     },
     "wof:country":"MA",
     "wof:geomhash":"6c460e1cf3fc6102565768516f7f6c63",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310318355,
-    "wof:lastmodified":1669161508,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Khaliaach",
     "wof:parent_id":890442529,
     "wof:placetype":"locality",

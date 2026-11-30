@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.16887,31.26929,-6.12887,31.30929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8381670176907: \"44d4ad1a-38aa-4990-a555-e110db5946fe\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559804
+        "gn:id":2559804,
+        "ovtr:id":"44d4ad1a-38aa-4990-a555-e110db5946fe"
     },
     "wof:country":"MA",
     "wof:geomhash":"ea845331fb0d2b10dcb9b2660cc0c9c7",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343968395,
-    "wof:lastmodified":1669157762,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Gmat",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

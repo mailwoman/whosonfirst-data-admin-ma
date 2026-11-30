@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.48959,32.40873,-4.44959,32.44873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689000223253: \"38830fe8-ced3-4ff8-960e-a627acba91ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559666
+        "gn:id":2559666,
+        "ovtr:id":"38830fe8-ced3-4ff8-960e-a627acba91ad"
     },
     "wof:country":"MA",
     "wof:geomhash":"686bfac86ab50c7c9ad016e77cc1dd66",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326648579,
-    "wof:lastmodified":1669157609,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Labbes",
     "wof:parent_id":1108784795,
     "wof:placetype":"locality",

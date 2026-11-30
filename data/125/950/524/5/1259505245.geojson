@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.27268,33.24883,-8.23268,33.28883",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8070044842400: \"d4c99e7f-27c2-4863-bb5f-f70b9268d010\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11472394
+        "gn:id":11472394,
+        "ovtr:id":"d4c99e7f-27c2-4863-bb5f-f70b9268d010"
     },
     "wof:country":"MA",
     "wof:geomhash":"1397626c9972f4ca7949ef3de1be19c2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259505245,
-    "wof:lastmodified":1669157396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mhimdat al Oued",
     "wof:parent_id":890445399,
     "wof:placetype":"locality",

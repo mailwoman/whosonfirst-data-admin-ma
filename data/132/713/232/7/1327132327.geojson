@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.92342,31.53084,-6.88342,31.57084",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8653167843382: \"80dff33c-81e4-415e-9c62-aac406ad2052\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529354
+        "gn:id":2529354,
+        "ovtr:id":"80dff33c-81e4-415e-9c62-aac406ad2052"
     },
     "wof:country":"MA",
     "wof:geomhash":"f540cdf0fa507c0f8d8d9dc3511cf3cc",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327132327,
-    "wof:lastmodified":1669156842,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tahtacht",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

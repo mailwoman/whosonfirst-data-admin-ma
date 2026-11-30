@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.12412,30.14016,-9.08412,30.18016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205222428477: \"1910ffba-a92c-42c1-92c9-828f58eff1c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131281
+        "gn:id":11131281,
+        "ovtr:id":"1910ffba-a92c-42c1-92c9-828f58eff1c9"
     },
     "wof:country":"MA",
     "wof:geomhash":"372999ff4e4ecb7ab9844e2d61bc4abf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226635255,
-    "wof:lastmodified":1669161057,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiourhza",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

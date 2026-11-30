@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.34546,35.10857,-3.30546,35.14857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8933469150559: \"5e0990cf-be63-4225-a578-5fe817bd09a6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472403
+        "gn:id":8472403,
+        "ovtr:id":"5e0990cf-be63-4225-a578-5fe817bd09a6"
     },
     "wof:country":"MA",
     "wof:geomhash":"f124e66446e2ec62c6e7b226c6e23117",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259585583,
-    "wof:lastmodified":1669159990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Igharbiouene",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

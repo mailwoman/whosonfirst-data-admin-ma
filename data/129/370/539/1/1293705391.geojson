@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.3141,35.37583,-5.2741,35.41583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752074549307: \"6b9583af-e720-41c1-bc2c-a0a6caa16df4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2545574
+        "gn:id":2545574,
+        "ovtr:id":"6b9583af-e720-41c1-bc2c-a0a6caa16df4"
     },
     "wof:country":"MA",
     "wof:geomhash":"12ee629ffc582a97fab33eedaae52269",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293705391,
-    "wof:lastmodified":1669161327,
+    "wof:lastmodified":1796066469,
     "wof:name":"Isandane",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

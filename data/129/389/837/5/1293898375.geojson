@@ -27,6 +27,12 @@
     "lbl:bbox":"-10.19203,28.97083,-10.15203,29.01083",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8689599927602: \"099ddbb7-a1dd-4b41-b0f6-2b654040f837\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -70,7 +76,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2544042
+        "gn:id":2544042,
+        "ovtr:id":"099ddbb7-a1dd-4b41-b0f6-2b654040f837"
     },
     "wof:country":"MA",
     "wof:geomhash":"e7b0ef3058737f7c79f4a7088d9f29fe",
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":1293898375,
-    "wof:lastmodified":1669158572,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ksabi",
     "wof:parent_id":1108784815,
     "wof:placetype":"locality",

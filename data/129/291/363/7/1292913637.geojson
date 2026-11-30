@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.19055,35.02124,-6.15055,35.06124",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8678661260954: \"b92197ce-79aa-40ca-8cd8-3c66017ab14f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2539832
+        "gn:id":2539832,
+        "ovtr:id":"b92197ce-79aa-40ca-8cd8-3c66017ab14f"
     },
     "wof:country":"MA",
     "wof:geomhash":"03baf4d6a62bbcd5e98ed9ace9d4dbe3",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1292913637,
-    "wof:lastmodified":1669161452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad El Ghoumari",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

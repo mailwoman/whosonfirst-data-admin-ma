@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.41139,30.37298,-9.37139,30.41298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8094919083924: \"e1cd14d5-36f4-40fc-8db6-983a4c73d626\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10375235
+        "gn:id":10375235,
+        "ovtr:id":"e1cd14d5-36f4-40fc-8db6-983a4c73d626"
     },
     "wof:country":"MA",
     "wof:geomhash":"901626dd165750cb777f29070cd43968",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193121193,
-    "wof:lastmodified":1669160818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamaaytizder",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.97869,29.74624,-8.93869,29.78624",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028249201132: \"7f1c636d-fe44-4724-99bb-790db1f834a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2530369
+        "gn:id":2530369,
+        "ovtr:id":"7f1c636d-fe44-4724-99bb-790db1f834a2"
     },
     "wof:country":"MA",
     "wof:geomhash":"a4ef36c7bdf8956ea91c1d6d46e3b5ed",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209830321,
-    "wof:lastmodified":1669160826,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tandilt",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

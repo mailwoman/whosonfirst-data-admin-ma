@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.97502,35.22687,-2.93502,35.26687",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8253974016391: \"37465044-7210-4c60-b5de-79014b6d937f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529695
+        "gn:id":2529695,
+        "ovtr:id":"37465044-7210-4c60-b5de-79014b6d937f"
     },
     "wof:country":"MA",
     "wof:geomhash":"92eac9a80d9904c61c9f278ac567a0a6",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243077897,
-    "wof:lastmodified":1669159918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tari Arbi",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

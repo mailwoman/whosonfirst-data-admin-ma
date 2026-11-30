@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.97392,29.84527,-8.93392,29.88527",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8612493893760: \"07d5b859-4459-4e18-aff4-1c7cfabfa12f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130857
+        "gn:id":11130857,
+        "ovtr:id":"07d5b859-4459-4e18-aff4-1c7cfabfa12f"
     },
     "wof:country":"MA",
     "wof:geomhash":"a719cc476c56f190dc98428af3ec2a79",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1276865855,
-    "wof:lastmodified":1669156285,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarikiyt",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

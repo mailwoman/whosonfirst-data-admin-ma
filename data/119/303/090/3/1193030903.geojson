@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.3985,34.88918,-3.3585,34.92918",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8528427546649: \"ce87472c-32b1-47e6-82c6-f6aa2e4e7d31\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2539485
+        "gn:id":2539485,
+        "ovtr:id":"ce87472c-32b1-47e6-82c6-f6aa2e4e7d31"
     },
     "wof:country":"MA",
     "wof:geomhash":"e7704314c532f2d40e880c31a399dbcb",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193030903,
-    "wof:lastmodified":1669159841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Mohand",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

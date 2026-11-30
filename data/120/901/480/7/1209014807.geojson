@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.51854,34.60967,-3.47854,34.64967",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8941293170119: \"bfed8a96-6e0e-4a81-b074-fe101f17e14b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526215
+        "gn:id":2526215,
+        "ovtr:id":"bfed8a96-6e0e-4a81-b074-fe101f17e14b"
     },
     "wof:country":"MA",
     "wof:geomhash":"be12df3d5cdc6fc41bff189f73096ca7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209014807,
-    "wof:lastmodified":1669159726,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zawyat Moulay Driss",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.82292,30.6587,-9.78292,30.6987",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8639276541099: \"97bd4bfc-a0e9-4e7e-bda6-f2ca7d9cd3b8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527958
+        "gn:id":2527958,
+        "ovtr:id":"97bd4bfc-a0e9-4e7e-bda6-f2ca7d9cd3b8"
     },
     "wof:country":"MA",
     "wof:geomhash":"edf5d9ca0807e021ee6eec65ef81508a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293113611,
-    "wof:lastmodified":1669161007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timzghouine",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.79554,34.15123,-4.75554,34.19123",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306188763825: \"d873999e-485b-44c9-a8b3-db3ed890a9ca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2551863
+        "gn:id":2551863,
+        "ovtr:id":"d873999e-485b-44c9-a8b3-db3ed890a9ca"
     },
     "wof:country":"MA",
     "wof:geomhash":"f0f20a65f766a057ae46ee4568e39cf6",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1326540333,
-    "wof:lastmodified":1669157940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar el Ateira",
     "wof:parent_id":1108784805,
     "wof:placetype":"locality",

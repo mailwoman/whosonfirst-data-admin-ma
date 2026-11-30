@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.11459,29.9113,-9.07459,29.9513",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820152275777: \"d63add28-c2d0-42c6-a7f5-bc458f3a4c32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130701
+        "gn:id":11130701,
+        "ovtr:id":"d63add28-c2d0-42c6-a7f5-bc458f3a4c32"
     },
     "wof:country":"MA",
     "wof:geomhash":"6f501882328551470213b155f4f06b84",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209934723,
-    "wof:lastmodified":1669160982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Assa-n-Tidli",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

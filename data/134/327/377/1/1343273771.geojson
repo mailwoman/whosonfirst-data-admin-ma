@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.49362,35.02931,-3.45362,35.06931",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611141037205: \"846cafa6-03e9-4b57-a597-c47326fabfa9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11092582
+        "gn:id":11092582,
+        "ovtr:id":"846cafa6-03e9-4b57-a597-c47326fabfa9"
     },
     "wof:country":"MA",
     "wof:geomhash":"516d470ba502b5f3a847cdfb397e277a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343273771,
-    "wof:lastmodified":1669159789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Abderahmane",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

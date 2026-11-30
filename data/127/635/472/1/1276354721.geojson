@@ -26,6 +26,12 @@
     "lbl:bbox":"-10.1,29.39,-10.06,29.43",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8921644558549: \"b30c4d49-13fd-45d4-a9b4-a57c4d4ab7e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2547278
+        "gn:id":2547278,
+        "ovtr:id":"b30c4d49-13fd-45d4-a9b4-a57c4d4ab7e7"
     },
     "wof:country":"MA",
     "wof:geomhash":"96fbc8fffd7855dc57c79475cbd2e705",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276354721,
-    "wof:lastmodified":1669158533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Id Bousmaina",
     "wof:parent_id":1108784841,
     "wof:placetype":"locality",

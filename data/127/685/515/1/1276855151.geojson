@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.67553,30.74169,-9.63553,30.78169",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337288612614: \"9eea5118-7d38-4db9-930d-57a5548852d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10900849
+        "gn:id":10900849,
+        "ovtr:id":"9eea5118-7d38-4db9-930d-57a5548852d2"
     },
     "wof:country":"MA",
     "wof:geomhash":"78c9eb7c381b9cb1bc9cc828b5f01e6c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276855151,
-    "wof:lastmodified":1669160672,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iboudrarn",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

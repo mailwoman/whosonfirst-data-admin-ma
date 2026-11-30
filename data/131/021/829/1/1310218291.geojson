@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.86773,34.93033,-5.82773,34.97033",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395673286690: \"caf13bdd-373c-458d-9e0d-d38bc47d3681\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10992534
+        "gn:id":10992534,
+        "ovtr:id":"caf13bdd-373c-458d-9e0d-d38bc47d3681"
     },
     "wof:country":"MA",
     "wof:geomhash":"fd6645c2909e6c0e05111ac82d8d9f43",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310218291,
-    "wof:lastmodified":1669161468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dchar Maalem",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.27468,35.15729,-3.23468,35.19729",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8544463040502: \"7998245c-6200-4943-a6b0-35a8dd0925a4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471854
+        "gn:id":8471854,
+        "ovtr:id":"7998245c-6200-4943-a6b0-35a8dd0925a4"
     },
     "wof:country":"MA",
     "wof:geomhash":"761e2737aa9f512c2c213083c3170475",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260092045,
-    "wof:lastmodified":1669159732,
+    "wof:lastmodified":1796066469,
     "wof:name":"Izaoumene",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

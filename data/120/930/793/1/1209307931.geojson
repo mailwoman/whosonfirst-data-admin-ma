@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.77803,31.1225,-8.73803,31.1625",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744608370558: \"ae1078b8-b7d4-4a75-bb27-331dd224bc4c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11149321
+        "gn:id":11149321,
+        "ovtr:id":"ae1078b8-b7d4-4a75-bb27-331dd224bc4c"
     },
     "wof:country":"MA",
     "wof:geomhash":"a89f1f43b988db365bbd908aceec9c8b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209307931,
-    "wof:lastmodified":1669159024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tal'aint",
     "wof:parent_id":890440847,
     "wof:placetype":"locality",

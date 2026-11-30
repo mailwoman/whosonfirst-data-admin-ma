@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.44643,34.91187,-4.40643,34.95187",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8450970850286: \"f45e7a44-5492-4cab-8aba-04432db55a6e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2546333
+        "gn:id":2546333,
+        "ovtr:id":"f45e7a44-5492-4cab-8aba-04432db55a6e"
     },
     "wof:country":"MA",
     "wof:geomhash":"787f978b2776914af6636c3802c9006e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310511761,
-    "wof:lastmodified":1669161699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imaziouene",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.68481,35.06915,-2.64481,35.10915",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8580707188180: \"2c69142f-da4e-4670-8544-56810d66c324\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2546931
+        "gn:id":2546931,
+        "ovtr:id":"2c69142f-da4e-4670-8544-56810d66c324"
     },
     "wof:country":"MA",
     "wof:geomhash":"39cdff72084b6cc067493f8d87091084",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226352683,
-    "wof:lastmodified":1669159818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Ifoutatene",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.57398,35.21814,-5.53398,35.25814",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8212490267889: \"22202b07-103e-4437-825c-e2a0276cd5df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2554023
+        "gn:id":2554023,
+        "ovtr:id":"22202b07-103e-4437-825c-e2a0276cd5df"
     },
     "wof:country":"MA",
     "wof:geomhash":"f76dda56b99180e3e71870b104f51013",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360103521,
-    "wof:lastmodified":1669161292,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bou Sarouas",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.81919,35.12735,-3.77919,35.16735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823668120858: \"55c97c26-62e7-4daf-951a-71f45b811ce0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8559235
+        "gn:id":8559235,
+        "ovtr:id":"55c97c26-62e7-4daf-951a-71f45b811ce0"
     },
     "wof:country":"MA",
     "wof:geomhash":"6662fe78572b44158c3fcc0f98e8b321",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259385059,
-    "wof:lastmodified":1669159763,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Ichahchouhene",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

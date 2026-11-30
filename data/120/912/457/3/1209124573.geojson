@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.28,34.83,-4.24,34.87",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8387799353757: \"8b488d1d-62ea-4fe7-a8dd-9d83e0d6df0f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527158
+        "gn:id":2527158,
+        "ovtr:id":"8b488d1d-62ea-4fe7-a8dd-9d83e0d6df0f"
     },
     "wof:country":"MA",
     "wof:geomhash":"195fcc10b3cbac80bd99f3ef92096f6c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209124573,
-    "wof:lastmodified":1669161386,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tizi Fri",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.99242,35.34929,-5.95242,35.38929",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8513204277269: \"e9e88110-e55b-4b5b-b631-143563f52581\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526968
+        "gn:id":2526968,
+        "ovtr:id":"e9e88110-e55b-4b5b-b631-143563f52581"
     },
     "wof:country":"MA",
     "wof:geomhash":"51b511f7602abd47c899ec5eb0a73304",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242592503,
-    "wof:lastmodified":1669161403,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tnine Sidi Lyamani",
     "wof:parent_id":1108784783,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.38048,30.24508,-9.34048,30.28508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156044888683: \"8dd708a8-ddaf-4a3d-b498-6fd0c363f668\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10889447
+        "gn:id":10889447,
+        "ovtr:id":"8dd708a8-ddaf-4a3d-b498-6fd0c363f668"
     },
     "wof:country":"MA",
     "wof:geomhash":"02aa1626ba56fbfe4d2363c9493225c9",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1293877551,
-    "wof:lastmodified":1669156276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiougnaou",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

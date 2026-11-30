@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.57192,30.05493,-9.53192,30.09493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8836153591612: \"9b93b916-6e63-4f25-92ad-8c66bd3c9379\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10869539
+        "gn:id":10869539,
+        "ovtr:id":"9b93b916-6e63-4f25-92ad-8c66bd3c9379"
     },
     "wof:country":"MA",
     "wof:geomhash":"b87062de07c801d634d31de932364fc5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209510487,
-    "wof:lastmodified":1669160833,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tien Ali Ou Addi",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.49749,30.22678,-8.45749,30.26678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8710065232626: \"b6c8eca8-402b-4b18-a51c-96678eeb57a0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2552588
+        "gn:id":2552588,
+        "ovtr:id":"b6c8eca8-402b-4b18-a51c-96678eeb57a0"
     },
     "wof:country":"MA",
     "wof:geomhash":"5cdaaf14bc74acca4bc6ffb0f7256f7f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242989249,
-    "wof:lastmodified":1669161994,
+    "wof:lastmodified":1796066469,
     "wof:name":"Walqadi",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

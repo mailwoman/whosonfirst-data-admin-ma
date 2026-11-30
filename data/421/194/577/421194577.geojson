@@ -14,6 +14,13 @@
     "lbl:longitude":-7.977495,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2529362: \"Tata\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2529362"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -154,6 +161,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2529362,
         "gp:id":1541284,
         "qs_pg:id":1118309,
         "wd:id":"Q1780997"
@@ -174,7 +182,7 @@
         }
     ],
     "wof:id":421194577,
-    "wof:lastmodified":1669161852,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tata",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

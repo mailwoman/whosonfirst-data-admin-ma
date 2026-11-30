@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.58771,29.99807,-9.54771,30.03807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379974290936: \"47583c91-f8a0-4da7-9b4e-a0431a75c7e5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560669
+        "gn:id":2560669,
+        "ovtr:id":"47583c91-f8a0-4da7-9b4e-a0431a75c7e5"
     },
     "wof:country":"MA",
     "wof:geomhash":"8abaef919924f8c9e857f16aa79bbfe3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226664619,
-    "wof:lastmodified":1669161982,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Ahmed",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

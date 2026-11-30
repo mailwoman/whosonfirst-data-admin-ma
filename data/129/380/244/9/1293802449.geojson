@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.3245,34.8283,-2.2845,34.8683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8005642695525: \"79de124b-5e54-49b0-a1d0-0abf11f14b5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2555700
+        "gn:id":2555700,
+        "ovtr:id":"79de124b-5e54-49b0-a1d0-0abf11f14b5c"
     },
     "wof:country":"MA",
     "wof:geomhash":"2fa85e5db694b6b3db26f029027c19e3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293802449,
-    "wof:lastmodified":1669159956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Bni Ouachkard",
     "wof:parent_id":1108784771,
     "wof:placetype":"locality",

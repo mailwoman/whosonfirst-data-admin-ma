@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.90465,31.46797,-6.86465,31.50797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503145699768: \"74083c31-025c-4f7f-9d4e-b6064dfcd771\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2531560
+        "gn:id":2531560,
+        "ovtr:id":"74083c31-025c-4f7f-9d4e-b6064dfcd771"
     },
     "wof:country":"MA",
     "wof:geomhash":"fc2232dccd88db847549fbae11ae11f4",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209825723,
-    "wof:lastmodified":1669156686,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamganssift",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

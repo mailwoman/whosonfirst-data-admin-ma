@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.8735,29.84361,-8.8335,29.88361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8813191156525: \"9b70c1ac-1434-48bd-89d0-a06d3bd25a18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130890
+        "gn:id":11130890,
+        "ovtr:id":"9b70c1ac-1434-48bd-89d0-a06d3bd25a18"
     },
     "wof:country":"MA",
     "wof:geomhash":"3c1e06a061f896bddefd8de6405b2cb6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226034185,
-    "wof:lastmodified":1669161074,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tawriyrt-n-Brour",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

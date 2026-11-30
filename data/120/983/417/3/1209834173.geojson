@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.97859,34.39042,-4.93859,34.43042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897147148765: \"ccf08503-e93e-44c0-936a-e4b0f5ed4237\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2547666
+        "gn:id":2547666,
+        "ovtr:id":"ccf08503-e93e-44c0-936a-e4b0f5ed4237"
     },
     "wof:country":"MA",
     "wof:geomhash":"4f6a2ed533a7b502caddbfed59a008cd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209834173,
-    "wof:lastmodified":1669158174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Hamrane El Oued",
     "wof:parent_id":890418103,
     "wof:placetype":"locality",

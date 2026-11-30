@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.81014,31.03546,-8.77014,31.07546",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8108279614860: \"4ea9165b-0e0f-47b1-84eb-a54f75e43aed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11149308
+        "gn:id":11149308,
+        "ovtr:id":"4ea9165b-0e0f-47b1-84eb-a54f75e43aed"
     },
     "wof:country":"MA",
     "wof:geomhash":"23156575f37a75e1b6c0654abd0a8629",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343381477,
-    "wof:lastmodified":1669159313,
+    "wof:lastmodified":1796066469,
     "wof:name":"Touguelkheyr",
     "wof:parent_id":890440847,
     "wof:placetype":"locality",

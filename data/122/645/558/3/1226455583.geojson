@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.00399,35.04682,-3.96399,35.08682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498977836651: \"cf1cad2e-08a5-4a84-a1e6-96444b6954d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10958274
+        "gn:id":10958274,
+        "ovtr:id":"cf1cad2e-08a5-4a84-a1e6-96444b6954d5"
     },
     "wof:country":"MA",
     "wof:geomhash":"c7c4f25dc0ff2cff31ec9776de947657",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226455583,
-    "wof:lastmodified":1669161677,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaouiat Sidi Aissa",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.13855,30.45217,-8.09855,30.49217",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8797078883157: \"b60ccd36-485b-45e2-b630-62e81a49ccfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2528664
+        "gn:id":2528664,
+        "ovtr:id":"b60ccd36-485b-45e2-b630-62e81a49ccfd"
     },
     "wof:country":"MA",
     "wof:geomhash":"a73e695ce6c1be860011b78e3f6f4893",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277089235,
-    "wof:lastmodified":1669160738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tifirras",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

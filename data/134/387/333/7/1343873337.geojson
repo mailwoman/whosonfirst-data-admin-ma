@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.2627,30.14254,-9.2227,30.18254",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429277569197: \"b19947ad-a08d-4665-9589-d46b2583691d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557721
+        "gn:id":2557721,
+        "ovtr:id":"b19947ad-a08d-4665-9589-d46b2583691d"
     },
     "wof:country":"MA",
     "wof:geomhash":"73a9b20c29415d945260db6286275b6c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343873337,
-    "wof:lastmodified":1669156233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anou Ljadid",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

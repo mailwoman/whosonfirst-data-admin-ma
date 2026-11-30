@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.1018,30.51031,-6.0618,30.55031",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8019925932104: \"1c70b180-5be5-4915-b20b-de93e46b25cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -71,7 +77,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527434
+        "gn:id":2527434,
+        "ovtr:id":"1c70b180-5be5-4915-b20b-de93e46b25cc"
     },
     "wof:country":"MA",
     "wof:geomhash":"5af39578b64ebfce7e77077379f236c5",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1310511777,
-    "wof:lastmodified":1669157483,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tizguine",
     "wof:parent_id":890424149,
     "wof:placetype":"locality",

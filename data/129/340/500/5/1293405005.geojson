@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.96841,34.93148,-3.92841,34.97148",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8470616604672: \"ac592b1a-0066-471c-8b49-d40e8792735e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2554059
+        "gn:id":2554059,
+        "ovtr:id":"ac592b1a-0066-471c-8b49-d40e8792735e"
     },
     "wof:country":"MA",
     "wof:geomhash":"e562c71cded20695743a7d7ee6a8c45d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293405005,
-    "wof:lastmodified":1669161730,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bousaida",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

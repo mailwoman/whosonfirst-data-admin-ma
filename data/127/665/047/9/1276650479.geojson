@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.14553,30.13838,-9.10553,30.17838",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8077263040748: \"24e22afd-b27d-422d-bca7-0d87da3a6e04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131259
+        "gn:id":11131259,
+        "ovtr:id":"24e22afd-b27d-422d-bca7-0d87da3a6e04"
     },
     "wof:country":"MA",
     "wof:geomhash":"3c37b02a4c84431353ab533d15b9bcdb",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1276650479,
-    "wof:lastmodified":1669156287,
+    "wof:lastmodified":1796066469,
     "wof:name":"Irhirane",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

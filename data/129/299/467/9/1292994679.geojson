@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.40856,30.14602,-9.36856,30.18602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8399302799834: \"4264d331-707e-46ed-b32c-773b0736287a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10374985
+        "gn:id":10374985,
+        "ovtr:id":"4264d331-707e-46ed-b32c-773b0736287a"
     },
     "wof:country":"MA",
     "wof:geomhash":"a5a4801e09ea993576c86dc453c9df77",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292994679,
-    "wof:lastmodified":1669160977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tou Askri",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

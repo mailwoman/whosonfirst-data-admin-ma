@@ -16,6 +16,12 @@
     "lbl:bbox":"-9.11743,30.2735,-8.91743,30.4735",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8144958041100: \"05dc1c2d-228d-4c96-b100-962644d8547c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6546198,
+        "ovtr:id":"05dc1c2d-228d-4c96-b100-962644d8547c",
         "qs_pg:id":629337
     },
     "wof:country":"MA",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":890416967,
-    "wof:lastmodified":1669160454,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elguerdane",
     "wof:parent_id":890445395,
     "wof:placetype":"localadmin",

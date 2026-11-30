@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.77829,35.38503,-5.73829,35.42503",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8460072235795: \"6eca0e50-b60d-458b-999e-d1be4b09fc61\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526098
+        "gn:id":2526098,
+        "ovtr:id":"6eca0e50-b60d-458b-999e-d1be4b09fc61"
     },
     "wof:country":"MA",
     "wof:geomhash":"a9efbf3b6d507f5613415fb26629f36b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1343576201,
-    "wof:lastmodified":1669161289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zitouna",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

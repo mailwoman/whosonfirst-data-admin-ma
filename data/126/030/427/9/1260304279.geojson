@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.97856,29.8405,-8.93856,29.8805",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700759247599: \"5d3945fc-716a-4b8d-a881-89174a61c77d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560373
+        "gn:id":2560373,
+        "ovtr:id":"5d3945fc-716a-4b8d-a881-89174a61c77d"
     },
     "wof:country":"MA",
     "wof:geomhash":"f22cd3f908a2f0b6164d2bee85726552",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260304279,
-    "wof:lastmodified":1669161055,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Ben 'Issa",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.57901,35.36095,-5.53901,35.40095",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8431596782092: \"b2d7ac2c-d297-46fb-91e7-078531c05aa6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2569901
+        "gn:id":2569901,
+        "ovtr:id":"b2d7ac2c-d297-46fb-91e7-078531c05aa6"
     },
     "wof:country":"MA",
     "wof:geomhash":"cc655c1cd971cc44dc97dcff0fc5b90f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259502085,
-    "wof:lastmodified":1669161326,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aghbalou",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

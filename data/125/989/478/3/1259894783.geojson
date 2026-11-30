@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.79369,31.38369,-6.75369,31.42369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8854924637030: \"5c66acdd-43f5-47f7-a5c4-87e7a3357116\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2528732
+        "gn:id":2528732,
+        "ovtr:id":"5c66acdd-43f5-47f7-a5c4-87e7a3357116"
     },
     "wof:country":"MA",
     "wof:geomhash":"1871349f4455dc46f487d148c215e6a1",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1259894783,
-    "wof:lastmodified":1669157755,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tifticht",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.9886,29.93583,-8.9486,29.97583",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397165572622: \"91a51468-8f25-4896-92af-269b83fe68c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130847
+        "gn:id":11130847,
+        "ovtr:id":"91a51468-8f25-4896-92af-269b83fe68c6"
     },
     "wof:country":"MA",
     "wof:geomhash":"f26f93c8bab0468bd00f54596eeca07f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343251283,
-    "wof:lastmodified":1669161053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Oumziyl",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

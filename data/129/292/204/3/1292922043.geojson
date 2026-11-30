@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.93,29.73,-8.89,29.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683727333765: \"dcd3ff69-a8f6-4c85-8b47-90978f67ce7a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557833
+        "gn:id":2557833,
+        "ovtr:id":"dcd3ff69-a8f6-4c85-8b47-90978f67ce7a"
     },
     "wof:country":"MA",
     "wof:geomhash":"592f4118ef06116c30e59e9725ba99f4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292922043,
-    "wof:lastmodified":1669160896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anebdour",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

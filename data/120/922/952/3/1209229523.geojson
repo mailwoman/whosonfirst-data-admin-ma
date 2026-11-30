@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.93954,32.31779,-4.89954,32.35779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8772469220317: \"e8df5b13-87aa-4ab7-aae3-ee943d7427c6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2558864
+        "gn:id":2558864,
+        "ovtr:id":"e8df5b13-87aa-4ab7-aae3-ee943d7427c6"
     },
     "wof:country":"MA",
     "wof:geomhash":"720e53b4c7eb7418033011cef39feb7a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209229523,
-    "wof:lastmodified":1669157529,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Yakoub",
     "wof:parent_id":1108784795,
     "wof:placetype":"locality",

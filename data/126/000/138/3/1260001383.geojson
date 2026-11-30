@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.27018,33.08444,-8.23018,33.12444",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754719804944: \"3622e02b-ae01-4653-b788-58d57240fdb9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2549153
+        "gn:id":2549153,
+        "ovtr:id":"3622e02b-ae01-4653-b788-58d57240fdb9"
     },
     "wof:country":"MA",
     "wof:geomhash":"d401438f8b700fa51eb76c103e5d7970",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1260001383,
-    "wof:lastmodified":1669157239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Souk Et-Tleta des Oulad Hamdane",
     "wof:parent_id":890445399,
     "wof:placetype":"locality",

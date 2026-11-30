@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.14466,29.99811,-9.10466,30.03811",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429066838961: \"8a870e16-260f-4ac0-97d7-38bbff02cfd2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131458
+        "gn:id":11131458,
+        "ovtr:id":"8a870e16-260f-4ac0-97d7-38bbff02cfd2"
     },
     "wof:country":"MA",
     "wof:geomhash":"b4451c8c7e60859a01c32cc489273ec6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226131819,
-    "wof:lastmodified":1669160785,
+    "wof:lastmodified":1796066469,
     "wof:name":"Igourgar",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

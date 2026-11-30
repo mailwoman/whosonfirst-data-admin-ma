@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.55,34.63,-4.51,34.67",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8855680427736: \"abcff090-c863-458e-9e29-29b5cc722a8b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2555948
+        "gn:id":2555948,
+        "ovtr:id":"abcff090-c863-458e-9e29-29b5cc722a8b"
     },
     "wof:country":"MA",
     "wof:geomhash":"f1b9cb7fc23b1b0b12fd70b348f9af03",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326940619,
-    "wof:lastmodified":1669158297,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beni Bchir",
     "wof:parent_id":890418103,
     "wof:placetype":"locality",

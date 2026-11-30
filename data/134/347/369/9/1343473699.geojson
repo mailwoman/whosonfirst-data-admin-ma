@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.35549,34.98819,-4.31549,35.02819",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8853723574897: \"c379f74a-fe88-4107-98d9-de6d84faeddd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2528738
+        "gn:id":2528738,
+        "ovtr:id":"c379f74a-fe88-4107-98d9-de6d84faeddd"
     },
     "wof:country":"MA",
     "wof:geomhash":"5ed0817071d747fbe5326bc20887d809",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343473699,
-    "wof:lastmodified":1669161643,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Tifrouine",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

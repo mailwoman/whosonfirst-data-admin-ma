@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.21022,30.37735,-9.17022,30.41735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8408239965688: \"8c9cd37e-dcbe-480b-bd82-4f22a273d6c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131505
+        "gn:id":11131505,
+        "ovtr:id":"8c9cd37e-dcbe-480b-bd82-4f22a273d6c5"
     },
     "wof:country":"MA",
     "wof:geomhash":"58af458a7201709fb7a70123f028a06e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225829247,
-    "wof:lastmodified":1669160766,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chrarda",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

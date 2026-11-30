@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.56472,35.40807,-5.52472,35.44807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8210512613888: \"323f1c44-0c96-4cad-97f0-eeca57de581f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2550020
+        "gn:id":2550020,
+        "ovtr:id":"323f1c44-0c96-4cad-97f0-eeca57de581f"
     },
     "wof:country":"MA",
     "wof:geomhash":"d69d5c266747893f60fa705d6806281d",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1344075439,
-    "wof:lastmodified":1669161296,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lqarriyine",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.79558,31.77482,-5.75558,31.81482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8768724787346: \"d73541fb-a201-43a5-a002-f7fd8984c4ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2546555
+        "gn:id":2546555,
+        "ovtr:id":"d73541fb-a201-43a5-a002-f7fd8984c4ce"
     },
     "wof:country":"MA",
     "wof:geomhash":"fcea058c0177c4e0169ac79bced22b40",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209830375,
-    "wof:lastmodified":1669157668,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ihoudiguene",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.0061,31.22025,-7.9661,31.26025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167392978456: \"68203906-4d75-4a09-916c-2632632a4cfd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10950270
+        "gn:id":10950270,
+        "ovtr:id":"68203906-4d75-4a09-916c-2632632a4cfd"
     },
     "wof:country":"MA",
     "wof:geomhash":"202d17b723a1c70c6d63bcd3da9e7934",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276128827,
-    "wof:lastmodified":1669162085,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamgounsi",
     "wof:parent_id":1108784801,
     "wof:placetype":"locality",

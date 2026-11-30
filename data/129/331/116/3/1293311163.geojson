@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.57017,30.09727,-9.53017,30.13727",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8278130196233: \"0a23631f-cf50-42fa-af81-9207dfb59adf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527852
+        "gn:id":2527852,
+        "ovtr:id":"0a23631f-cf50-42fa-af81-9207dfb59adf"
     },
     "wof:country":"MA",
     "wof:geomhash":"bc65322139220abb5cdb4fcd4d411fbf",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293311163,
-    "wof:lastmodified":1669156230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tine Mansour",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

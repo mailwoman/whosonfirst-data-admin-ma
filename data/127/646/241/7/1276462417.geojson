@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.86527,34.63268,-4.82527,34.67268",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927712301493: \"21d11ce0-0cf3-49fd-b59a-c04b18eac505\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2540132
+        "gn:id":2540132,
+        "ovtr:id":"21d11ce0-0cf3-49fd-b59a-c04b18eac505"
     },
     "wof:country":"MA",
     "wof:geomhash":"e4445510dad48f10ce175915e8afb12c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276462417,
-    "wof:lastmodified":1669158200,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Ben Jemaa",
     "wof:parent_id":890418103,
     "wof:placetype":"locality",

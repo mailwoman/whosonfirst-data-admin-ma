@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.03342,29.72684,-8.99342,29.76684",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8341187330930: \"e3f34620-22e6-4f8a-b851-79ae87fb7dff\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2545836
+        "gn:id":2545836,
+        "ovtr:id":"e3f34620-22e6-4f8a-b851-79ae87fb7dff"
     },
     "wof:country":"MA",
     "wof:geomhash":"22ed5e579e16b127962b28bbe4c0aa0d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309822129,
-    "wof:lastmodified":1669160764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ighaln",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

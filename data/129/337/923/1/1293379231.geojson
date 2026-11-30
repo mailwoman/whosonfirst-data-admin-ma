@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.5984,30.55785,-7.5584,30.59785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8321307888119: \"c17b5843-460e-4e6b-b9df-b40a2769cf5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10921105
+        "gn:id":10921105,
+        "ovtr:id":"c17b5843-460e-4e6b-b9df-b40a2769cf5c"
     },
     "wof:country":"MA",
     "wof:geomhash":"c54d81cfb075a5601dba0108d26ea64b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293379231,
-    "wof:lastmodified":1669160606,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Diya",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

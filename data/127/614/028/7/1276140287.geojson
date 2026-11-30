@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.94061,30.85881,-7.90061,30.89881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216755632317: \"7869b548-f264-459a-aa94-0b3d41445e7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11147957
+        "gn:id":11147957,
+        "ovtr:id":"7869b548-f264-459a-aa94-0b3d41445e7d"
     },
     "wof:country":"MA",
     "wof:geomhash":"28367fe0d45e9c8cf1c23656e56c4234",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276140287,
-    "wof:lastmodified":1669160776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Ma'ad",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.80249,30.30581,-7.76249,30.34581",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375114014099: \"9ef29d52-8854-4600-881b-4d9489626cf4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2561593
+        "gn:id":2561593,
+        "ovtr:id":"9ef29d52-8854-4600-881b-4d9489626cf4"
     },
     "wof:country":"MA",
     "wof:geomhash":"d0e85619829688c0add7428f7ea97564",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209825737,
-    "wof:lastmodified":1669161063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agadir-n-Tala",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

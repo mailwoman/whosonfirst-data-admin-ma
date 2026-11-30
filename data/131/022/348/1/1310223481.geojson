@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.56954,34.55664,-2.52954,34.59664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8764048972013: \"5c85118f-9c86-49af-82b1-bd2ce1da0fe5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2549652
+        "gn:id":2549652,
+        "ovtr:id":"5c85118f-9c86-49af-82b1-bd2ce1da0fe5"
     },
     "wof:country":"MA",
     "wof:geomhash":"e1301746a7b4e0862565f44609bf0dbf",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310223481,
-    "wof:lastmodified":1669159757,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Mehiriz",
     "wof:parent_id":1108784813,
     "wof:placetype":"locality",

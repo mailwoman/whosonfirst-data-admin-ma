@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.5776,34.78658,-2.5376,34.82658",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8969957370388: \"2e5be3d7-73c1-410b-85e3-95f4b1303a68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526540
+        "gn:id":2526540,
+        "ovtr:id":"2e5be3d7-73c1-410b-85e3-95f4b1303a68"
     },
     "wof:country":"MA",
     "wof:geomhash":"41fbf12184b4e2ea8a808667ece8b875",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209019315,
-    "wof:lastmodified":1669159764,
+    "wof:lastmodified":1796066469,
     "wof:name":"Wawizaght",
     "wof:parent_id":1108784771,
     "wof:placetype":"locality",

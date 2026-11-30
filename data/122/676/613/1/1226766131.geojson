@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.41314,30.45558,-9.37314,30.49558",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117665172510: \"2e8281a3-89a3-4bcb-bcdc-4bbe7b3f049d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2530885
+        "gn:id":2530885,
+        "ovtr:id":"2e8281a3-89a3-4bcb-bcdc-4bbe7b3f049d"
     },
     "wof:country":"MA",
     "wof:geomhash":"94040a0c83173c393cb7b7e75cc16f8d",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226766131,
-    "wof:lastmodified":1669161993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamaayt Oufella",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

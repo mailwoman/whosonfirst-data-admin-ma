@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.48511,30.44781,-9.44511,30.48781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334993863054: \"44f6a026-0ba8-4c80-b08a-d5ff858901d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10375195
+        "gn:id":10375195,
+        "ovtr:id":"44f6a026-0ba8-4c80-b08a-d5ff858901d5"
     },
     "wof:country":"MA",
     "wof:geomhash":"91d9caa6d64714dfcc662c23533019e1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242671543,
-    "wof:lastmodified":1669160812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ighlane",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

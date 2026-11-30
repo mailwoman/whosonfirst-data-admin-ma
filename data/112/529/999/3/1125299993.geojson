@@ -18,6 +18,12 @@
     "lbl:longitude":-4.9906,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619567580253: \"818965c8-c825-46d6-b6ac-0b49f5d882fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6547004,
+        "ovtr:id":"818965c8-c825-46d6-b6ac-0b49f5d882fb",
         "qs_pg:id":630083
     },
     "wof:country":"MA",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1125299993,
-    "wof:lastmodified":1669157841,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Haj M Hamed",
     "wof:parent_id":890418103,
     "wof:placetype":"localadmin",

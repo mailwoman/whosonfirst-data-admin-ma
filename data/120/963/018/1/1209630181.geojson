@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.88759,29.61493,-8.84759,29.65493",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8657474276587: \"d1bc850a-e657-4f16-a09c-87167406941b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560339
+        "gn:id":2560339,
+        "ovtr:id":"d1bc850a-e657-4f16-a09c-87167406941b"
     },
     "wof:country":"MA",
     "wof:geomhash":"9e1f2829a93eafc84bd78917ddcd9376",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1209630181,
-    "wof:lastmodified":1669160873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Ben Said",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

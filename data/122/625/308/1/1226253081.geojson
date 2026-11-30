@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.6409,34.9138,-5.6009,34.9538",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382501678423: \"45d9c8d9-796c-4d71-b1db-1b711f9d272d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2548946
+        "gn:id":2548946,
+        "ovtr:id":"45d9c8d9-796c-4d71-b1db-1b711f9d272d"
     },
     "wof:country":"MA",
     "wof:geomhash":"8a905168228a19a796b50cc28ef2be82",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226253081,
-    "wof:lastmodified":1669161468,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Fej Denma",
     "wof:parent_id":1108784797,
     "wof:placetype":"locality",

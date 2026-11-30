@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.22341,29.55745,-9.18341,29.59745",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8530779093606: \"88d8844c-c575-4d37-86eb-6191a43d4610\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130209
+        "gn:id":11130209,
+        "ovtr:id":"88d8844c-c575-4d37-86eb-6191a43d4610"
     },
     "wof:country":"MA",
     "wof:geomhash":"0f17a82ba12b67d6cdbf0107ac6e2644",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226526307,
-    "wof:lastmodified":1669160910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Igoussaln",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

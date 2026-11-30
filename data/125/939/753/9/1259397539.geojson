@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.61447,34.93785,-2.57447,34.97785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8355361727911: \"a28017ce-2c5d-4192-90b0-7edb8afebb86\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2539526
+        "gn:id":2539526,
+        "ovtr:id":"a28017ce-2c5d-4192-90b0-7edb8afebb86"
     },
     "wof:country":"MA",
     "wof:geomhash":"d465fb2f138c6ff245301365f34407f4",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259397539,
-    "wof:lastmodified":1669159820,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad M'Halhal",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

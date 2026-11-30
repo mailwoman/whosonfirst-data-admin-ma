@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.62897,35.41042,-5.58897,35.45042",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382400857937: \"80128cfe-3468-4439-ac88-3c31f0a14c59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11043500
+        "gn:id":11043500,
+        "ovtr:id":"80128cfe-3468-4439-ac88-3c31f0a14c59"
     },
     "wof:country":"MA",
     "wof:geomhash":"e61c8f4ad4e9bf504c924da887fd47ec",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276876079,
-    "wof:lastmodified":1669161378,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Zina",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

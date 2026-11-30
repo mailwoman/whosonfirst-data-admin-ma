@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.12669,30.97283,-7.08669,31.01283",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8758594991742: \"9bd2a464-d28c-4060-bdd2-708a20a9ab73\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527336
+        "gn:id":2527336,
+        "ovtr:id":"9bd2a464-d28c-4060-bdd2-708a20a9ab73"
     },
     "wof:country":"MA",
     "wof:geomhash":"4845a0783c21fbbe4b0ae6288257b311",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343976531,
-    "wof:lastmodified":1669157753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tissirgat",
     "wof:parent_id":1108784843,
     "wof:placetype":"locality",

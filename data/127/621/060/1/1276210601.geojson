@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.38854,30.09663,-9.34854,30.13663",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001023481748: \"6b80b325-5d18-4c6a-bbd9-e55af0a9205e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945391
+        "gn:id":10945391,
+        "ovtr:id":"6b80b325-5d18-4c6a-bbd9-e55af0a9205e"
     },
     "wof:country":"MA",
     "wof:geomhash":"06b8dd9ad7f3d0dcba0e3bf76ea7eef9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276210601,
-    "wof:lastmodified":1669161071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tine Hafi",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.1847,30.48004,-9.1447,30.52004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8867892571514: \"e0a83a05-95dc-4c65-afa5-b947ecb1a46c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10948438
+        "gn:id":10948438,
+        "ovtr:id":"e0a83a05-95dc-4c65-afa5-b947ecb1a46c"
     },
     "wof:country":"MA",
     "wof:geomhash":"7b6e8328e0619558281730e21204ee28",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293777919,
-    "wof:lastmodified":1669160649,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait bel Haman",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

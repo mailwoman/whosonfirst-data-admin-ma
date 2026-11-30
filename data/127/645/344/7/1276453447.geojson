@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.62412,30.4613,-9.58412,30.5013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724843909253: \"820fca91-73fd-49a4-a3d5-53c4a462c594\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559524
+        "gn:id":2559524,
+        "ovtr:id":"820fca91-73fd-49a4-a3d5-53c4a462c594"
     },
     "wof:country":"MA",
     "wof:geomhash":"916ab0d66321dc014f556c48d11daacb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276453447,
-    "wof:lastmodified":1669162032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Mhand",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

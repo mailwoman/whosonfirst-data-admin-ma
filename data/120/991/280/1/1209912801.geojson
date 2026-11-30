@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.84331,31.50048,-6.80331,31.54048",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8500553933632: \"063ac53c-dbe1-4671-bbad-8cb859436ed2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11355852
+        "gn:id":11355852,
+        "ovtr:id":"063ac53c-dbe1-4671-bbad-8cb859436ed2"
     },
     "wof:country":"MA",
     "wof:geomhash":"05cf96a467d9a6abaaafbc7a93c34a73",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209912801,
-    "wof:lastmodified":1669156640,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iskounta",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.54367,30.17093,-9.50367,30.21093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8066296280034: \"e04477ec-fdfb-4318-94bc-0911e5c738f2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526635
+        "gn:id":2526635,
+        "ovtr:id":"e04477ec-fdfb-4318-94bc-0911e5c738f2"
     },
     "wof:country":"MA",
     "wof:geomhash":"cb7feda28ddc4c2ded7612b4ffee210d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276567103,
-    "wof:lastmodified":1669156279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tou Zaykou",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

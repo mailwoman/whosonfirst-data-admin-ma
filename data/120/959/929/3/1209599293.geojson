@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.05769,30.07923,-9.01769,30.11923",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8988658426616: \"5e2a8f29-28f5-48f6-9067-345715a1fa4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131385
+        "gn:id":11131385,
+        "ovtr:id":"5e2a8f29-28f5-48f6-9067-345715a1fa4f"
     },
     "wof:country":"MA",
     "wof:geomhash":"d4ad18095737bd4366638ba4c881ef7a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209599293,
-    "wof:lastmodified":1669160802,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Tagmout",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

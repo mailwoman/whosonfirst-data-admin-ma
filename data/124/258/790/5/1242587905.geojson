@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.1472,30.45787,-8.1072,30.49787",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8880410180219: \"e4e1df2d-810b-4e21-b0f2-1e1e03c92e8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560492
+        "gn:id":2560492,
+        "ovtr:id":"e4e1df2d-810b-4e21-b0f2-1e1e03c92e8f"
     },
     "wof:country":"MA",
     "wof:geomhash":"3fd72f472d43a81b51dc70b71363ae99",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242587905,
-    "wof:lastmodified":1669161127,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait 'Amrane",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":-4.91004,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8665335180400: \"9f08319d-4438-4752-a336-50e5acd3a9a7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -73,6 +79,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6547022,
+        "ovtr:id":"9f08319d-4438-4752-a336-50e5acd3a9a7",
         "qs_pg:id":630102
     },
     "wof:country":"MA",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1125300019,
-    "wof:lastmodified":1669161188,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bni Mansour",
     "wof:parent_id":890453883,
     "wof:placetype":"localadmin",

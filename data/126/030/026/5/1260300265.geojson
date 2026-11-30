@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.39737,35.11989,-5.35737,35.15989",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8233380125485: \"c3a2aa34-46d7-4e4c-94f1-6702aab9b457\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2530151
+        "gn:id":2530151,
+        "ovtr:id":"c3a2aa34-46d7-4e4c-94f1-6702aab9b457"
     },
     "wof:country":"MA",
     "wof:geomhash":"199a71e71d58cb133d932550c78378ed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1260300265,
-    "wof:lastmodified":1669161417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Taounit",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

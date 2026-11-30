@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.02596,29.50737,-8.98596,29.54737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012706732509: \"ccfcac08-b8bd-455e-863c-a9ad76663516\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130307
+        "gn:id":11130307,
+        "ovtr:id":"ccfcac08-b8bd-455e-863c-a9ad76663516"
     },
     "wof:country":"MA",
     "wof:geomhash":"8aeb51b6e5df6150380ee380d898f494",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209804677,
-    "wof:lastmodified":1669160962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tizi Oumanouz",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

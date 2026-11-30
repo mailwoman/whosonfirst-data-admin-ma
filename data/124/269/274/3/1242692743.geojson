@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.9,34.96,-3.86,35.0",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8246864221900: \"0c7a5897-b669-49f9-a1a3-318cfacff073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2554024
+        "gn:id":2554024,
+        "ovtr:id":"0c7a5897-b669-49f9-a1a3-318cfacff073"
     },
     "wof:country":"MA",
     "wof:geomhash":"79a359ed297366c0fca4b6434a5c9140",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242692743,
-    "wof:lastmodified":1669161675,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bouserot",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

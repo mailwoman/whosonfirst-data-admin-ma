@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.17407,30.05976,-9.13407,30.09976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8266800106720: \"694c1019-0eb8-4ecb-84b5-cecf0fa8b8b3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131165
+        "gn:id":11131165,
+        "ovtr:id":"694c1019-0eb8-4ecb-84b5-cecf0fa8b8b3"
     },
     "wof:country":"MA",
     "wof:geomhash":"9e865535b2cfa4b3c33250018d8617e8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310389397,
-    "wof:lastmodified":1669161053,
+    "wof:lastmodified":1796066469,
     "wof:name":"Assenndrar",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

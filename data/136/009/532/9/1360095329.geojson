@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.12469,30.62143,-5.08469,30.66143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8514419664971: \"b4f8621f-67e5-408c-9ad0-931b1f70ea65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2538805
+        "gn:id":2538805,
+        "ovtr:id":"b4f8621f-67e5-408c-9ad0-931b1f70ea65"
     },
     "wof:country":"MA",
     "wof:geomhash":"4226d253493b60fd34fad15704121dfe",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360095329,
-    "wof:lastmodified":1669157578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oum Jerane",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.34798,29.22279,-8.30798,29.26279",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8221858697184: \"1d7a6368-84b4-459f-ab84-0f5903623e32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526627
+        "gn:id":2526627,
+        "ovtr:id":"1d7a6368-84b4-459f-ab84-0f5903623e32"
     },
     "wof:country":"MA",
     "wof:geomhash":"f6b749cb9d3902647fbc0c7f99fc01ac",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327249911,
-    "wof:lastmodified":1669164522,
+    "wof:lastmodified":1796066469,
     "wof:name":"Touzounine",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

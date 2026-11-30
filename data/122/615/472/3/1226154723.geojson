@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.25106,34.84094,-2.21106,34.88094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834469383710: \"b00429e2-e193-4bcd-8eed-140b40b6e47c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11066891
+        "gn:id":11066891,
+        "ovtr:id":"b00429e2-e193-4bcd-8eed-140b40b6e47c"
     },
     "wof:country":"MA",
     "wof:geomhash":"b224648427e4d41e845701bea9f05ef5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226154723,
-    "wof:lastmodified":1669159822,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Harrou",
     "wof:parent_id":890453895,
     "wof:placetype":"locality",

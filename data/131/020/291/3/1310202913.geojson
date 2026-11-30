@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.85882,31.5134,-6.81882,31.5534",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8618523575317: \"6b314978-1622-45c1-8e50-eabd19686a7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11355841
+        "gn:id":11355841,
+        "ovtr:id":"6b314978-1622-45c1-8e50-eabd19686a7d"
     },
     "wof:country":"MA",
     "wof:geomhash":"65ff2c42209a3e245af1cb7bb4cd160a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310202913,
-    "wof:lastmodified":1669156593,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanacaht",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

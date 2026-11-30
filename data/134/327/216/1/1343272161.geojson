@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.48446,30.19522,-8.44446,30.23522",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8089174237628: \"9e984924-56c5-40ab-a933-ab0f88b1dcba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2545689
+        "gn:id":2545689,
+        "ovtr:id":"9e984924-56c5-40ab-a933-ab0f88b1dcba"
     },
     "wof:country":"MA",
     "wof:geomhash":"8be11eef21adc26599d4649f8ecafeca",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343272161,
-    "wof:lastmodified":1669160882,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ighil-n-Ouna",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

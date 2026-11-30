@@ -14,6 +14,12 @@
     "lbl:longitude":-9.662886,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8170918375497: \"fab39c98-ba4e-4466-b71c-87686bfce8bb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -56,6 +62,7 @@
     "wof:concordances":{
         "gn:id":2538377,
         "gp:id":1539390,
+        "ovtr:id":"fab39c98-ba4e-4466-b71c-87686bfce8bb",
         "qs_pg:id":479124
     },
     "wof:country":"MA",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":421181189,
-    "wof:lastmodified":1669164772,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rbat",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

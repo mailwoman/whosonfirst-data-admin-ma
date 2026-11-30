@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.05153,30.12485,-9.01153,30.16485",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071411769204: \"3859ef80-b702-4690-ad41-8c537c5eb839\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131404
+        "gn:id":11131404,
+        "ovtr:id":"3859ef80-b702-4690-ad41-8c537c5eb839"
     },
     "wof:country":"MA",
     "wof:geomhash":"e12f4e3630083598e4b096fd81cc0b01",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310495567,
-    "wof:lastmodified":1669161036,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Braim",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

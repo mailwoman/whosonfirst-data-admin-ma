@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.87179,35.00778,-2.83179,35.04778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814166604779: \"6b9bf273-ba12-4d13-be19-27ccbad8aaed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2538994
+        "gn:id":2538994,
+        "ovtr:id":"6b9bf273-ba12-4d13-be19-27ccbad8aaed"
     },
     "wof:country":"MA",
     "wof:geomhash":"8223b1e63c44a91ad16a9b210ed605a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276137901,
-    "wof:lastmodified":1669159812,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ouled Ben Yahia",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

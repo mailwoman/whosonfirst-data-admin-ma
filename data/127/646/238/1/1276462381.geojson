@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.25212,29.55111,-9.21212,29.59111",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8411373580165: \"e218b2f3-d2d7-4d08-894a-7d6f94c986a2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2528038
+        "gn:id":2528038,
+        "ovtr:id":"e218b2f3-d2d7-4d08-894a-7d6f94c986a2"
     },
     "wof:country":"MA",
     "wof:geomhash":"8accaaf5deea3cf54cce9539c6f5e807",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276462381,
-    "wof:lastmodified":1669161975,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiymliyliyne",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

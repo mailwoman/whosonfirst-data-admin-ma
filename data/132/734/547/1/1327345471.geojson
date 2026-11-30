@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.40204,35.06831,-3.36204,35.10831",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8300560089527: \"36c6e42f-fdce-4798-8d29-f61be079f531\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11092728
+        "gn:id":11092728,
+        "ovtr:id":"36c6e42f-fdce-4798-8d29-f61be079f531"
     },
     "wof:country":"MA",
     "wof:geomhash":"bdef3fe18c9d1bf9a807f9e260a3d230",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327345471,
-    "wof:lastmodified":1669160015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Touount",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.41159,35.08285,-3.37159,35.12285",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8263096547619: \"68c0c931-ace0-43b8-8b69-c6f203d0643c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11092729
+        "gn:id":11092729,
+        "ovtr:id":"68c0c931-ace0-43b8-8b69-c6f203d0643c"
     },
     "wof:country":"MA",
     "wof:geomhash":"c4cd773dfe59d2936562bbc71acf3951",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343361379,
-    "wof:lastmodified":1669159815,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iharouachene",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

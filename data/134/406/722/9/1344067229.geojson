@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.57922,29.94642,-7.53922,29.98642",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418156766701: \"e7b201ee-4eda-4ea0-8821-b1859fdd0f52\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527420
+        "gn:id":2527420,
+        "ovtr:id":"e7b201ee-4eda-4ea0-8821-b1859fdd0f52"
     },
     "wof:country":"MA",
     "wof:geomhash":"feca4507925e95599fc86b919f04d773",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344067229,
-    "wof:lastmodified":1669164509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tiskemoudine",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

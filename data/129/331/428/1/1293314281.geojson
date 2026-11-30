@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.48985,33.07175,-8.44985,33.11175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8375371646221: \"e65a5c1a-e4c4-4292-ad4b-eef541c4deaa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2549205
+        "gn:id":2549205,
+        "ovtr:id":"e65a5c1a-e4c4-4292-ad4b-eef541c4deaa"
     },
     "wof:country":"MA",
     "wof:geomhash":"d6d5fcb993166d50d0adce0c0f08c144",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293314281,
-    "wof:lastmodified":1669157393,
+    "wof:lastmodified":1796066469,
     "wof:name":"Et Taloua",
     "wof:parent_id":890445399,
     "wof:placetype":"locality",

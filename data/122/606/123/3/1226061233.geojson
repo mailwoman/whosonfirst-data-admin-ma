@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.80792,33.77737,-3.76792,33.81737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8373964152225: \"cd2a5aed-83a4-4b1b-b701-1ac67ae90f05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529885
+        "gn:id":2529885,
+        "ovtr:id":"cd2a5aed-83a4-4b1b-b701-1ac67ae90f05"
     },
     "wof:country":"MA",
     "wof:geomhash":"6a90e2c8513a217846dcfb91d9d59ceb",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226061233,
-    "wof:lastmodified":1669159698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Targa Madi",
     "wof:parent_id":1108784807,
     "wof:placetype":"locality",

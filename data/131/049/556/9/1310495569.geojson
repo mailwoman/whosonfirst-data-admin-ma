@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.2212,30.11617,-9.1812,30.15617",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428376097553: \"6c17da0e-0de1-4d91-90b7-9a058f678c63\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131079
+        "gn:id":11131079,
+        "ovtr:id":"6c17da0e-0de1-4d91-90b7-9a058f678c63"
     },
     "wof:country":"MA",
     "wof:geomhash":"e9bdfb87f722a17085c632c385c0bf72",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310495569,
-    "wof:lastmodified":1669161038,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tourhach",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

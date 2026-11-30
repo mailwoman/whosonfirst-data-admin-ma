@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.28045,35.5634,-5.24045,35.6034",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382478964870: \"a1347ea5-d1c1-4a65-abb5-e3bddab27d71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11060635
+        "gn:id":11060635,
+        "ovtr:id":"a1347ea5-d1c1-4a65-abb5-e3bddab27d71"
     },
     "wof:country":"MA",
     "wof:geomhash":"0193f5e3988fb9b06ce4ab4817236d32",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1260192005,
-    "wof:lastmodified":1669161396,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Abdessalam",
     "wof:parent_id":1796661381,
     "wof:placetype":"locality",

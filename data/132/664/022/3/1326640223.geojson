@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.55914,29.20355,-8.51914,29.24355",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8041072465882: \"f4204630-cd46-4c76-9c50-d04e7aaa9e7d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559416
+        "gn:id":2559416,
+        "ovtr:id":"f4204630-cd46-4c76-9c50-d04e7aaa9e7d"
     },
     "wof:country":"MA",
     "wof:geomhash":"b13dc11edfbcd964967b29b42d5aaf22",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326640223,
-    "wof:lastmodified":1669164516,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Oua Belli",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

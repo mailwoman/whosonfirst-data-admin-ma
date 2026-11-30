@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.7796,31.28772,-7.7396,31.32772",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414101936209: \"fed8eb0c-1795-435f-9ace-5d7223f73c71\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11353515
+        "gn:id":11353515,
+        "ovtr:id":"fed8eb0c-1795-435f-9ace-5d7223f73c71"
     },
     "wof:country":"MA",
     "wof:geomhash":"38865d73ce71c22b12cfdbd5ce8e877b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360105107,
-    "wof:lastmodified":1669159421,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayt ou 'Amrane",
     "wof:parent_id":1108784801,
     "wof:placetype":"locality",

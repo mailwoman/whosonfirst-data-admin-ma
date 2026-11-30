@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.58283,30.44378,-9.54283,30.48378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8407121251164: \"016813e9-81b1-4b13-b65a-b756a912236f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557703
+        "gn:id":2557703,
+        "ovtr:id":"016813e9-81b1-4b13-b65a-b756a912236f"
     },
     "wof:country":"MA",
     "wof:geomhash":"f438abc048e3060fd0c044819d2c55df",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293802519,
-    "wof:lastmodified":1669160567,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anou-n-Feg",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

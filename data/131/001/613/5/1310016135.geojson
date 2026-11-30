@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.59599,30.56537,-7.55599,30.60537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644987876636: \"cf998600-2752-47f8-9326-6512be61cb55\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559576
+        "gn:id":2559576,
+        "ovtr:id":"cf998600-2752-47f8-9326-6512be61cb55"
     },
     "wof:country":"MA",
     "wof:geomhash":"dec7c01d97b44f0ba18fcd91c18d75d2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310016135,
-    "wof:lastmodified":1669160896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Ma'rout",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

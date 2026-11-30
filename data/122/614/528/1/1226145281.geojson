@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.42692,35.08983,-3.38692,35.12983",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8292446647207: \"06d051c9-35a7-47a6-955d-b1c64e417579\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11092716
+        "gn:id":11092716,
+        "ovtr:id":"06d051c9-35a7-47a6-955d-b1c64e417579"
     },
     "wof:country":"MA",
     "wof:geomhash":"155fe594acb95e6f76ffcfc4b3cd0444",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226145281,
-    "wof:lastmodified":1669159745,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Rached",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

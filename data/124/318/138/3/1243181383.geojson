@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.14981,34.82204,-5.10981,34.86204",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8404900738950: \"a17b8951-fee5-45a9-805b-a4f484d59e05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10925940
+        "gn:id":10925940,
+        "ovtr:id":"a17b8951-fee5-45a9-805b-a4f484d59e05"
     },
     "wof:country":"MA",
     "wof:geomhash":"a7d2ce1096a71862086bc94ad74d8e99",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243181383,
-    "wof:lastmodified":1669161310,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Mizal",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

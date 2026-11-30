@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.88636,35.11778,-4.84636,35.15778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8047322750435: \"25e3a3d6-f5b0-4abd-8209-f1cd2a96a7ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557249
+        "gn:id":2557249,
+        "ovtr:id":"25e3a3d6-f5b0-4abd-8209-f1cd2a96a7ee"
     },
     "wof:country":"MA",
     "wof:geomhash":"ef27fbaa83d9009ff6d26ebc2f1960cd",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226762605,
-    "wof:lastmodified":1669161466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Aghil Tassafete",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

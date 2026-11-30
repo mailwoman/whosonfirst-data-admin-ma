@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.91661,35.03714,-2.87661,35.07714",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178159190921: \"d0f8a42c-9db4-4bcf-85ff-bb30989092e7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10961513
+        "gn:id":10961513,
+        "ovtr:id":"d0f8a42c-9db4-4bcf-85ff-bb30989092e7"
     },
     "wof:country":"MA",
     "wof:geomhash":"49ea679aaad111b16a3a10d05ff4bdda",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343366911,
-    "wof:lastmodified":1669159864,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain Eddib",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.26973,30.00183,-9.22973,30.04183",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8811394815223: \"62f51d84-0d0f-4546-ae30-c00b32205bf3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945537
+        "gn:id":10945537,
+        "ovtr:id":"62f51d84-0d0f-4546-ae30-c00b32205bf3"
     },
     "wof:country":"MA",
     "wof:geomhash":"67a4420ae31a0f58b6224479c9be3d57",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193002301,
-    "wof:lastmodified":1669160748,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akenbouchi",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

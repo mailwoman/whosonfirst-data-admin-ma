@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.98471,35.32431,-5.94471,35.36431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8729000492758: \"eeeb442f-fcf8-4acb-b718-9a2879676ea5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2539826
+        "gn:id":2539826,
+        "ovtr:id":"eeeb442f-fcf8-4acb-b718-9a2879676ea5"
     },
     "wof:country":"MA",
     "wof:geomhash":"c229a21b67a7a1d3569f6c589211427a",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343377509,
-    "wof:lastmodified":1669161521,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Oulad Erriyahi",
     "wof:parent_id":1108784783,
     "wof:placetype":"locality",

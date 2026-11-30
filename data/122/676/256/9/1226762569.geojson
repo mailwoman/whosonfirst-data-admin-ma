@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.17,34.74,-4.13,34.78",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677079593973: \"2e7cf3d1-ebd7-4118-9cd4-acf02b9ce6ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2538205
+        "gn:id":2538205,
+        "ovtr:id":"2e7cf3d1-ebd7-4118-9cd4-acf02b9ce6ad"
     },
     "wof:country":"MA",
     "wof:geomhash":"a91c2c24cfb5c91e8dd43d13270da240",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226762569,
-    "wof:lastmodified":1669161656,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rhar el Kais",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

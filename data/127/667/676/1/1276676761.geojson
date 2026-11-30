@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.68196,35.204,-5.64196,35.244",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8073787998244: \"088fe233-b509-4895-9e2b-9b923ed69aca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2561301
+        "gn:id":2561301,
+        "ovtr:id":"088fe233-b509-4895-9e2b-9b923ed69aca"
     },
     "wof:country":"MA",
     "wof:geomhash":"9c96db7db855a52e1256a1de0bb7f082",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1276676761,
-    "wof:lastmodified":1669161371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aguekimene",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

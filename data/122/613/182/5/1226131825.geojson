@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.86262,30.01593,-8.82262,30.05593",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8716310813927: \"5187be28-291c-4fed-8a27-901cdfcefe6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11142695
+        "gn:id":11142695,
+        "ovtr:id":"5187be28-291c-4fed-8a27-901cdfcefe6b"
     },
     "wof:country":"MA",
     "wof:geomhash":"5d5d4373be0f29c5430f31ccaab4325e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226131825,
-    "wof:lastmodified":1669160800,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Widar-n-Izdar",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

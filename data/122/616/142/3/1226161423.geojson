@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.10273,31.12571,-5.06273,31.16571",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8742074739202: \"bebc9fb9-3e11-4a18-82c1-d4def5f50393\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2596318
+        "gn:id":2596318,
+        "ovtr:id":"bebc9fb9-3e11-4a18-82c1-d4def5f50393"
     },
     "wof:country":"MA",
     "wof:geomhash":"cdd49e82a30383bbf295cff9fde97337",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226161423,
-    "wof:lastmodified":1669157507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azekkour",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.63366,30.65491,-9.59366,30.69491",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395356374270: \"49be1a93-1e27-47cf-b79c-bae74fa7c51e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2564877
+        "gn:id":2564877,
+        "ovtr:id":"49be1a93-1e27-47cf-b79c-bae74fa7c51e"
     },
     "wof:country":"MA",
     "wof:geomhash":"ad0df8e1c2a36c7872f3d8911c004308",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360295709,
-    "wof:lastmodified":1669160523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aourir n Ait Nasser",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

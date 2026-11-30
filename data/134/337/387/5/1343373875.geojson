@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.00931,34.90974,-4.96931,34.94974",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506079676350: \"8bf9e3da-38c9-4997-b50e-c9f8e639127a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2549565
+        "gn:id":2549565,
+        "ovtr:id":"8bf9e3da-38c9-4997-b50e-c9f8e639127a"
     },
     "wof:country":"MA",
     "wof:geomhash":"32be895bc87fa37e3dd2dcb0778427f4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343373875,
-    "wof:lastmodified":1669161264,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Misab",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

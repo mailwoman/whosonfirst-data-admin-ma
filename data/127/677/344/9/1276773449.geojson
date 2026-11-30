@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.73745,32.41517,-4.69745,32.45517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8136047212822: \"cceb01ab-2b3d-459b-9f9f-a7df97c12339\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526263
+        "gn:id":2526263,
+        "ovtr:id":"cceb01ab-2b3d-459b-9f9f-a7df97c12339"
     },
     "wof:country":"MA",
     "wof:geomhash":"f98f75874404bc30844ec018b6ef5d72",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276773449,
-    "wof:lastmodified":1669157626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zawyat Sidi Hamza",
     "wof:parent_id":1108784795,
     "wof:placetype":"locality",

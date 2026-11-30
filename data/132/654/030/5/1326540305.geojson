@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.18405,32.01664,-9.14405,32.05664",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509238354949: \"bed26591-b99e-42ae-9832-63d8b8926936\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2549097
+        "gn:id":2549097,
+        "ovtr:id":"bed26591-b99e-42ae-9832-63d8b8926936"
     },
     "wof:country":"MA",
     "wof:geomhash":"8182ac78ec7a87962ab037d1da25b02f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1326540305,
-    "wof:lastmodified":1669162449,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Ghiate",
     "wof:parent_id":890445397,
     "wof:placetype":"locality",

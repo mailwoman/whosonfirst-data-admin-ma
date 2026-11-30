@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.94152,35.07881,-5.90152,35.11881",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600201229437: \"4dcfde67-e4a7-414f-ad92-039d3b2b107b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2540028
+        "gn:id":2540028,
+        "ovtr:id":"4dcfde67-e4a7-414f-ad92-039d3b2b107b"
     },
     "wof:country":"MA",
     "wof:geomhash":"3f7e1aefa3da49fa0a4f5f90e543d941",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260098719,
-    "wof:lastmodified":1669161416,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Bou Jnoune Bounaqqab",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.57825,30.42849,-9.53825,30.46849",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8142382386320: \"e55ee0db-27c1-413c-a712-8415b25977ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8542176
+        "gn:id":8542176,
+        "ovtr:id":"e55ee0db-27c1-413c-a712-8415b25977ea"
     },
     "wof:country":"MA",
     "wof:geomhash":"e84a9e29c7df596c97b0c41013b7ede0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242661525,
-    "wof:lastmodified":1669160803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Taoukt",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.28719,31.10926,-8.24719,31.14926",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736882464984: \"e7b13778-26db-49f3-9763-ae64442810fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11149423
+        "gn:id":11149423,
+        "ovtr:id":"e7b13778-26db-49f3-9763-ae64442810fb"
     },
     "wof:country":"MA",
     "wof:geomhash":"9f9cc3d4dd47bb2f1d4eebd67a863978",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243383805,
-    "wof:lastmodified":1669159427,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imi-n- Tala",
     "wof:parent_id":1108784801,
     "wof:placetype":"locality",

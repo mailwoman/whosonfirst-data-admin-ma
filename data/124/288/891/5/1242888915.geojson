@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.799,35.19828,-4.759,35.23828",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8099699037313: \"0ffe91c9-0db4-470b-9feb-5ac3d07c8037\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2544982
+        "gn:id":2544982,
+        "ovtr:id":"0ffe91c9-0db4-470b-9feb-5ac3d07c8037"
     },
     "wof:country":"MA",
     "wof:geomhash":"0326182e261cdb091ab55a5641dd1ed2",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1242888915,
-    "wof:lastmodified":1669161270,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jmedrane",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

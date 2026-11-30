@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.27672,30.05833,-9.23672,30.09833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8216672415559: \"f07ab024-27d4-4658-8bc4-aa077a62df88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945473
+        "gn:id":10945473,
+        "ovtr:id":"f07ab024-27d4-4658-8bc4-aa077a62df88"
     },
     "wof:country":"MA",
     "wof:geomhash":"abc409e0c89f39a16e4e284f084cde48",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310089533,
-    "wof:lastmodified":1669160753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Zekri",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.61708,34.41212,-4.57708,34.45212",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507107459684: \"58160252-3ede-4522-98d0-65d496b06cee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11043097
+        "gn:id":11043097,
+        "ovtr:id":"58160252-3ede-4522-98d0-65d496b06cee"
     },
     "wof:country":"MA",
     "wof:geomhash":"8adb9ac585043a7d7d4ce1247844d676",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242784839,
-    "wof:lastmodified":1669158094,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Echarrat",
     "wof:parent_id":890418103,
     "wof:placetype":"locality",

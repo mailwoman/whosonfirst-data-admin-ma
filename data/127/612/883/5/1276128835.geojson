@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.02995,29.84535,-8.98995,29.88535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8076866304495: \"c2ff4e45-c7e6-48a1-a999-6c0d1f2e0a1a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2546937
+        "gn:id":2546937,
+        "ovtr:id":"c2ff4e45-c7e6-48a1-a999-6c0d1f2e0a1a"
     },
     "wof:country":"MA",
     "wof:geomhash":"05cd22079ffed82c552951f5929d56e4",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276128835,
-    "wof:lastmodified":1669161136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ifoullousn",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

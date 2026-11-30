@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.5438,35.11619,-3.5038,35.15619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650229871893: \"6822f8cc-1657-41f4-b24d-f91c4e8fb0c7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529630
+        "gn:id":2529630,
+        "ovtr:id":"6822f8cc-1657-41f4-b24d-f91c4e8fb0c7"
     },
     "wof:country":"MA",
     "wof:geomhash":"5266847e1456f86b74731a154d8a26c9",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326648585,
-    "wof:lastmodified":1669159964,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tarrhant",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

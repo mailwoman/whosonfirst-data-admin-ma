@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.90885,30.42369,-7.86885,30.46369",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8719877448412: \"8cb2d229-842f-4678-b1bd-6fe337bc8978\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10955878
+        "gn:id":10955878,
+        "ovtr:id":"8cb2d229-842f-4678-b1bd-6fe337bc8978"
     },
     "wof:country":"MA",
     "wof:geomhash":"96e8e55627da0e7628a0b6b3d302ed6b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326514133,
-    "wof:lastmodified":1669161015,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tanfkakht",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

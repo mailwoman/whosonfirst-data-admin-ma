@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.60446,35.60628,-5.56446,35.64628",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365706135298: \"2b8ba307-00be-44e2-8ab0-faf0f1133088\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10955341
+        "gn:id":10955341,
+        "ovtr:id":"2b8ba307-00be-44e2-8ab0-faf0f1133088"
     },
     "wof:country":"MA",
     "wof:geomhash":"d79af15237cfeaad44898c71167921b0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343265265,
-    "wof:lastmodified":1669161428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Laatnoune",
     "wof:parent_id":890442529,
     "wof:placetype":"locality",

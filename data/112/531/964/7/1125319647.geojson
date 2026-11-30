@@ -18,6 +18,12 @@
     "lbl:longitude":-7.45414,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row spr id=890442533 name=Casablanca: \"Sidi Bernoussi is an arrondissement of the city of Casablanca, not part of Mohammedia Prefecture.\"",
+            "property":"wof:parent_id"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":7.0,
@@ -53,10 +59,10 @@
     "src:lbl_centroid":"qs_pg",
     "src:population":"geonames",
     "wof:belongsto":[
-        102191573,
         85632693,
-        1796661359,
-        890424147
+        102191573,
+        890442533,
+        1796661359
     ],
     "wof:breaches":[],
     "wof:concordances":{
@@ -70,15 +76,15 @@
         {
             "continent_id":102191573,
             "country_id":85632693,
-            "county_id":890424147,
+            "county_id":890442533,
             "localadmin_id":1125319647,
             "region_id":1796661359
         }
     ],
     "wof:id":1125319647,
-    "wof:lastmodified":1669156900,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Bernoussi",
-    "wof:parent_id":890424147,
+    "wof:parent_id":890442533,
     "wof:placetype":"localadmin",
     "wof:population":164875,
     "wof:population_rank":9,

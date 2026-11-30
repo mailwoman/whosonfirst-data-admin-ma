@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.53428,35.73817,-5.49428,35.77817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8100988930248: \"206ffd74-027b-440d-99ba-81a9a8c42ba4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560858
+        "gn:id":2560858,
+        "ovtr:id":"206ffd74-027b-440d-99ba-81a9a8c42ba4"
     },
     "wof:country":"MA",
     "wof:geomhash":"56d7a14403ec552ce19648d99c87bc84",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327152781,
-    "wof:lastmodified":1669161592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain es Srhir",
     "wof:parent_id":890442529,
     "wof:placetype":"locality",

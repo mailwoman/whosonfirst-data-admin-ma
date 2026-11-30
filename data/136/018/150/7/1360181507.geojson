@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.53702,31.93829,-3.49702,31.97829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8236507513289: \"cf7758a1-e3f9-42e1-be06-5b8185d0d67e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2544025
+        "gn:id":2544025,
+        "ovtr:id":"cf7758a1-e3f9-42e1-be06-5b8185d0d67e"
     },
     "wof:country":"MA",
     "wof:geomhash":"2a134e4470810b265738740d5b70f74b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360181507,
-    "wof:lastmodified":1669157592,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bni Ouzim",
     "wof:parent_id":1108784773,
     "wof:placetype":"locality",

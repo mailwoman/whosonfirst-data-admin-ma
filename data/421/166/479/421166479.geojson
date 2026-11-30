@@ -27,6 +27,13 @@
     "lbl:longitude":-6.78568,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2560939: \"Ain El Aouda\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2560939"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -95,7 +102,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2560886,
+        "gn:id":2560939,
         "gp:id":1529908,
         "qs_pg:id":266881,
         "wk:page":"A%C3%AFn_El_Aouda"
@@ -116,7 +123,7 @@
         }
     ],
     "wof:id":421166479,
-    "wof:lastmodified":1669164696,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain el Aouda",
     "wof:parent_id":890429101,
     "wof:placetype":"locality",

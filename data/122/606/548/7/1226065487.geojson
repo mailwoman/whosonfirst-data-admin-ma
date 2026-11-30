@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.04827,31.80817,-7.00827,31.84817",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262399787953: \"75fdecf0-4a26-49ad-b238-076502ce6ca6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2532392
+        "gn:id":2532392,
+        "ovtr:id":"75fdecf0-4a26-49ad-b238-076502ce6ca6"
     },
     "wof:country":"MA",
     "wof:geomhash":"02bc76a00da6aac703ea60db63d82062",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226065487,
-    "wof:lastmodified":1669161939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sour",
     "wof:parent_id":1108784785,
     "wof:placetype":"locality",

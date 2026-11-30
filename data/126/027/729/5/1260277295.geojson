@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.32272,30.11395,-9.28272,30.15395",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256757252722: \"ec185a22-6056-477d-b78c-05450fabc59a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945618
+        "gn:id":10945618,
+        "ovtr:id":"ec185a22-6056-477d-b78c-05450fabc59a"
     },
     "wof:country":"MA",
     "wof:geomhash":"3b7c1d18a6663ec940461b3fab24302f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260277295,
-    "wof:lastmodified":1669160911,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bou Miya",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

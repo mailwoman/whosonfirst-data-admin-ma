@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.53649,35.82105,-5.49649,35.86105",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8351040545847: \"ce572033-c523-42da-a59b-cd8b18750c6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2552752
+        "gn:id":2552752,
+        "ovtr:id":"ce572033-c523-42da-a59b-cd8b18750c6b"
     },
     "wof:country":"MA",
     "wof:geomhash":"d72c5f4fbe555bef654bb8fd4f67fa14",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225962717,
-    "wof:lastmodified":1669161413,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Lkharroub",
     "wof:parent_id":890442529,
     "wof:placetype":"locality",

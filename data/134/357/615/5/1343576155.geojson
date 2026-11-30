@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.06611,29.7538,-9.02611,29.7938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8035403113810: \"21710281-2494-42bb-91db-83d0a8b877d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557810
+        "gn:id":2557810,
+        "ovtr:id":"21710281-2494-42bb-91db-83d0a8b877d2"
     },
     "wof:country":"MA",
     "wof:geomhash":"bda92a484dd07eecbe7639f020ab8f48",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343576155,
-    "wof:lastmodified":1669160479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aniyrgui",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

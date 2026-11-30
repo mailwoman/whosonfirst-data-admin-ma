@@ -16,6 +16,12 @@
     "lbl:bbox":"-7.34169,32.13384,-7.14169,32.33384",
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":11.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8628006659011: \"4a2b8e9d-3464-4d3c-b51a-c307a61baf17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -43,6 +49,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6546751,
+        "ovtr:id":"4a2b8e9d-3464-4d3c-b51a-c307a61baf17",
         "qs_pg:id":629851
     },
     "wof:country":"MA",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":890440661,
-    "wof:lastmodified":1669158666,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elaamria",
     "wof:parent_id":1108784785,
     "wof:placetype":"localadmin",

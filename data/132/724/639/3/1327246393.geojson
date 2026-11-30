@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.63298,35.03864,-3.59298,35.07864",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847870995364: \"706e9bea-c150-402c-b6a1-77f94427928d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557770
+        "gn:id":2557770,
+        "ovtr:id":"706e9bea-c150-402c-b6a1-77f94427928d"
     },
     "wof:country":"MA",
     "wof:geomhash":"81b39740c8ef7f281a462ae609b646cf",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327246393,
-    "wof:lastmodified":1669160016,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Aanguiche",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

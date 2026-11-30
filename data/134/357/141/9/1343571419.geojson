@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.97996,32.89403,-5.93996,32.93403",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8085833390949: \"78417a91-a410-47f8-9766-740789937a72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526963
+        "gn:id":2526963,
+        "ovtr:id":"78417a91-a410-47f8-9766-740789937a72"
     },
     "wof:country":"MA",
     "wof:geomhash":"1e0b0f0b7d95828c7fc6e6bedfb8c0b8",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343571419,
-    "wof:lastmodified":1669156569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tnine Kef en Nsour",
     "wof:parent_id":1108784791,
     "wof:placetype":"locality",

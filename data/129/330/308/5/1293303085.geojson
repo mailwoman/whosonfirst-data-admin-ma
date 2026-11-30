@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.60004,35.24275,-5.56004,35.28275",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8726532118518: \"a5d7dd17-6c76-4bc3-ad01-11ab26c745da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2552966
+        "gn:id":2552966,
+        "ovtr:id":"a5d7dd17-6c76-4bc3-ad01-11ab26c745da"
     },
     "wof:country":"MA",
     "wof:geomhash":"57c322b1a27e55ff565f0311d8b52e24",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1293303085,
-    "wof:lastmodified":1669161570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Dar Bjou",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

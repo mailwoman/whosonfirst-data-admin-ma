@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.06,34.85,-5.02,34.89",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336053263649: \"ee84234d-a1b2-44f3-a37e-e1b890cd60d8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2556540
+        "gn:id":2556540,
+        "ovtr:id":"ee84234d-a1b2-44f3-a37e-e1b890cd60d8"
     },
     "wof:country":"MA",
     "wof:geomhash":"a8af4c5a78db782654a5e4eb1f30cb7c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276350827,
-    "wof:lastmodified":1669161213,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azmamra",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

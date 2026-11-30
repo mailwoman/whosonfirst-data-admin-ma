@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.81047,31.61938,-6.77047,31.65938",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8491713761411: \"aa59855b-b382-42de-b727-91c31a0aa583\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11355880
+        "gn:id":11355880,
+        "ovtr:id":"aa59855b-b382-42de-b727-91c31a0aa583"
     },
     "wof:country":"MA",
     "wof:geomhash":"ac6eb11050f64ac52dfe38c8213dc5d5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343654953,
-    "wof:lastmodified":1669156758,
+    "wof:lastmodified":1796066469,
     "wof:name":"Irouhane",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

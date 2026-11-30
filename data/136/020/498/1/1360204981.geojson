@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.26769,32.37517,-9.22769,32.41517",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584039563541: \"90546988-c9d1-4423-9842-0a3dc5bf1b7f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10460561
+        "gn:id":10460561,
+        "ovtr:id":"90546988-c9d1-4423-9842-0a3dc5bf1b7f"
     },
     "wof:country":"MA",
     "wof:geomhash":"c927d15c59d2b924d7c6669c4e36b823",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360204981,
-    "wof:lastmodified":1669164290,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Mouti",
     "wof:parent_id":890445397,
     "wof:placetype":"locality",

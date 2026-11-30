@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.38507,34.84223,-4.34507,34.88223",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8358229828595: \"1e5f78a8-8400-4e32-9144-0601f39ffea7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557267
+        "gn:id":2557267,
+        "ovtr:id":"1e5f78a8-8400-4e32-9144-0601f39ffea7"
     },
     "wof:country":"MA",
     "wof:geomhash":"eda7cca6d3061ec43b00da04dcce6845",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343576135,
-    "wof:lastmodified":1669161698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arhennoui",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.73577,34.47508,-5.69577,34.51508",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8971184480092: \"5c2c31e7-cb8e-4a55-a2a8-953cbf5828e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2539657
+        "gn:id":2539657,
+        "ovtr:id":"5c2c31e7-cb8e-4a55-a2a8-953cbf5828e9"
     },
     "wof:country":"MA",
     "wof:geomhash":"a12f4a2e2895ac45ae42d351ad2690af",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293697101,
-    "wof:lastmodified":1669160257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Oulad Kaddour",
     "wof:parent_id":890429091,
     "wof:placetype":"locality",

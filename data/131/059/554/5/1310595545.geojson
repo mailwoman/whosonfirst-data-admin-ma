@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.22053,30.08374,-9.18053,30.12374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8690555166916: \"90c9626a-acd5-4d8c-9a75-b0c8b70fc8d2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131112
+        "gn:id":11131112,
+        "ovtr:id":"90c9626a-acd5-4d8c-9a75-b0c8b70fc8d2"
     },
     "wof:country":"MA",
     "wof:geomhash":"3d5275c3c3877bd5e43c26d238c14bd1",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1310595545,
-    "wof:lastmodified":1669156226,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Ouakrim",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

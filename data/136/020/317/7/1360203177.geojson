@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.83102,30.7366,-7.79102,30.7766",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344317295858: \"4d3e77b0-443b-4836-b470-2c7622323b85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529979
+        "gn:id":2529979,
+        "ovtr:id":"4d3e77b0-443b-4836-b470-2c7622323b85"
     },
     "wof:country":"MA",
     "wof:geomhash":"b100e48a33a642656ace345c61407710",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360203177,
-    "wof:lastmodified":1669162032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tawzant",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

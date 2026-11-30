@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.85043,34.1228,-4.81043,34.1628",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8045692878011: \"44675ce4-aa75-4d46-a491-2196c5dd1ea8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2544838
+        "gn:id":2544838,
+        "ovtr:id":"44675ce4-aa75-4d46-a491-2196c5dd1ea8"
     },
     "wof:country":"MA",
     "wof:geomhash":"48483e9bf45393ddbb04574f7a5fd4c7",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1327450003,
-    "wof:lastmodified":1669163354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ain Kansara",
     "wof:parent_id":1108784805,
     "wof:placetype":"locality",

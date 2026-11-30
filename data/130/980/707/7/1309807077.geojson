@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.61206,35.62304,-5.57206,35.66304",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8992283310780: \"f64332b8-d874-4265-8ddd-28c705ed3f1d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10955329
+        "gn:id":10955329,
+        "ovtr:id":"f64332b8-d874-4265-8ddd-28c705ed3f1d"
     },
     "wof:country":"MA",
     "wof:geomhash":"7933a02924cfa44739ca12ab05e964e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309807077,
-    "wof:lastmodified":1669161221,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Mimoune",
     "wof:parent_id":890442529,
     "wof:placetype":"locality",

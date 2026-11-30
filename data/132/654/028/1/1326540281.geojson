@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.54444,30.45941,-9.50444,30.49941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8488019805923: \"9dc07202-d750-4ff4-9170-19465f72d29c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2531221
+        "gn:id":2531221,
+        "ovtr:id":"9dc07202-d750-4ff4-9170-19465f72d29c"
     },
     "wof:country":"MA",
     "wof:geomhash":"b76b29583f3edb606af4b48e0a0d6e09",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326540281,
-    "wof:lastmodified":1669161019,
+    "wof:lastmodified":1796066469,
     "wof:name":"Takouit Ou Mzilen",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

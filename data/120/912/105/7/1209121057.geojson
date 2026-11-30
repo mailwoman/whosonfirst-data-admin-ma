@@ -26,6 +26,12 @@
     "lbl:bbox":"-4.1,35.18,-4.06,35.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8519435951938: \"50913d74-aa08-4ab3-b954-fdcfb2c9c541\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2546901
+        "gn:id":2546901,
+        "ovtr:id":"50913d74-aa08-4ab3-b954-fdcfb2c9c541"
     },
     "wof:country":"MA",
     "wof:geomhash":"f86d09ec103931c1733b8ecdd9b9cc7d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209121057,
-    "wof:lastmodified":1669161665,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ifrane Tanda",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

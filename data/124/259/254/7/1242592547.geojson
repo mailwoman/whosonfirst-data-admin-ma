@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.43743,35.65224,-5.39743,35.69224",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262283289482: \"d0373fed-52ff-4b43-bb8e-9f33d306c65a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2552999
+        "gn:id":2552999,
+        "ovtr:id":"d0373fed-52ff-4b43-bb8e-9f33d306c65a"
     },
     "wof:country":"MA",
     "wof:geomhash":"a7ba8f6f7f9e740afcd3cf05b91bcc96",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1242592547,
-    "wof:lastmodified":1669161422,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Belouazene",
     "wof:parent_id":1108784777,
     "wof:placetype":"locality",

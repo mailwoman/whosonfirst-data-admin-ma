@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.99913,29.74758,-8.95913,29.78758",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276843933370: \"55493bc3-1cc8-41d6-81a3-a2e49e374c49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,7 +80,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130870
+        "gn:id":11130870,
+        "ovtr:id":"55493bc3-1cc8-41d6-81a3-a2e49e374c49"
     },
     "wof:country":"MA",
     "wof:geomhash":"01dd913101bfdf14b338b69877842242",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1293379225,
-    "wof:lastmodified":1669160613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazoult",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

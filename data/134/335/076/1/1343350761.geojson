@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.18424,30.01741,-9.14424,30.05741",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654381027879: \"2d5aaee4-fda9-4c84-8c9d-06489807e78f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131190
+        "gn:id":11131190,
+        "ovtr:id":"2d5aaee4-fda9-4c84-8c9d-06489807e78f"
     },
     "wof:country":"MA",
     "wof:geomhash":"0ca64f8256174cd4853d1fb60b12b553",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343350761,
-    "wof:lastmodified":1669160973,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ida ou Fennou",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

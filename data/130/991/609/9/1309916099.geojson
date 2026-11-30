@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.77679,30.29942,-7.73679,30.33942",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8480419449645: \"9e1efb52-7d02-43b6-8cf0-68164ee0facc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2558209
+        "gn:id":2558209,
+        "ovtr:id":"9e1efb52-7d02-43b6-8cf0-68164ee0facc"
     },
     "wof:country":"MA",
     "wof:geomhash":"5c4c2537a97287a1f3878aed46f2101f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309916099,
-    "wof:lastmodified":1669160877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amadghar",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

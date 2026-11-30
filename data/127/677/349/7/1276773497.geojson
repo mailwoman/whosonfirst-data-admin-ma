@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.26492,32.2176,-5.22492,32.2576",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353783877509: \"810490dc-42c7-466e-8454-1b505a78a9d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527059
+        "gn:id":2527059,
+        "ovtr:id":"810490dc-42c7-466e-8454-1b505a78a9d5"
     },
     "wof:country":"MA",
     "wof:geomhash":"b0b6ac2ddf0e4920a93dfb54898d18fe",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276773497,
-    "wof:lastmodified":1669157626,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tizraoulene",
     "wof:parent_id":1108784795,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.86144,29.83365,-8.82144,29.87365",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8654280347532: \"e0a6d882-2c39-4a58-a53c-3e3df18b4ef9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130915
+        "gn:id":11130915,
+        "ovtr:id":"e0a6d882-2c39-4a58-a53c-3e3df18b4ef9"
     },
     "wof:country":"MA",
     "wof:geomhash":"dd5c1557c8134cabf25da439ea348ca6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243156133,
-    "wof:lastmodified":1669161993,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azghagh",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

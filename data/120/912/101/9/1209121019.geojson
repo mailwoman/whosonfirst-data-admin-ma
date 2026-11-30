@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.34272,30.2602,-8.30272,30.3002",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862694949133: \"ebfff86c-740c-405c-9237-1478dfecc5db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2530456
+        "gn:id":2530456,
+        "ovtr:id":"ebfff86c-740c-405c-9237-1478dfecc5db"
     },
     "wof:country":"MA",
     "wof:geomhash":"cc37f63408c18713606c91e044f95852",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209121019,
-    "wof:lastmodified":1669160756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tamsoult",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

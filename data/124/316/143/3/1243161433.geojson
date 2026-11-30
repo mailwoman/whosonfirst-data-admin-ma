@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.86324,30.75683,-7.82324,30.79683",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8284274046680: \"5985183e-b377-47e7-8b12-5bc9aef19553\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11147992
+        "gn:id":11147992,
+        "ovtr:id":"5985183e-b377-47e7-8b12-5bc9aef19553"
     },
     "wof:country":"MA",
     "wof:geomhash":"dd860782fd3040cc78b1ae036e909bb4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243161433,
-    "wof:lastmodified":1669160509,
+    "wof:lastmodified":1796066469,
     "wof:name":"Talat-n-ou Gnar",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

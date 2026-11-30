@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.25228,35.38941,-5.21228,35.42941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081206185702: \"a9ea9d18-ab53-4fef-8a40-1b93c65044d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2571054
+        "gn:id":2571054,
+        "ovtr:id":"a9ea9d18-ab53-4fef-8a40-1b93c65044d5"
     },
     "wof:country":"MA",
     "wof:geomhash":"e19b1e4194a1f8e25a8fbe9951429733",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327152817,
-    "wof:lastmodified":1669161325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tadmamte",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

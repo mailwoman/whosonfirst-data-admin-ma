@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.33458,35.20961,-5.29458,35.24961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232147735570: \"9a650826-69ff-4e83-bb01-c4d67650d8a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2553027
+        "gn:id":2553027,
+        "ovtr:id":"9a650826-69ff-4e83-bb01-c4d67650d8a3"
     },
     "wof:country":"MA",
     "wof:geomhash":"cc1af881b131352e7fa74430a73fcd0d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242587959,
-    "wof:lastmodified":1669161251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Akoba",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.14055,30.45471,-8.10055,30.49471",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8219679358510: \"e88fd92d-5aef-4b5a-97ce-4b66f441bf8f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11143986
+        "gn:id":11143986,
+        "ovtr:id":"e88fd92d-5aef-4b5a-97ce-4b66f441bf8f"
     },
     "wof:country":"MA",
     "wof:geomhash":"6c5a6f56ba6ad737afc801755840f6e4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209804679,
-    "wof:lastmodified":1669160969,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait 'Abdellah-ou-Hammou",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

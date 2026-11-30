@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.03608,29.85544,-8.99608,29.89544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8289338766801: \"bac5184f-b502-486a-828e-9b886d6722f3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130779
+        "gn:id":11130779,
+        "ovtr:id":"bac5184f-b502-486a-828e-9b886d6722f3"
     },
     "wof:country":"MA",
     "wof:geomhash":"5217e539f3afd7ed768d31b17bae59ac",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293090343,
-    "wof:lastmodified":1669160896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Talb",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

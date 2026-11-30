@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.98,34.89,-3.94,34.93",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262715138322: \"addd4460-eb00-420b-9a7c-bce46aac7392\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2556537
+        "gn:id":2556537,
+        "ovtr:id":"addd4460-eb00-420b-9a7c-bce46aac7392"
     },
     "wof:country":"MA",
     "wof:geomhash":"9a0f02077af9ea0604d6693c4817bbf6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259397533,
-    "wof:lastmodified":1669161661,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azmousa Quihia",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

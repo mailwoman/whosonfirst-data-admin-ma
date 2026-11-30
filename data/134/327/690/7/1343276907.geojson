@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.96896,29.12288,-8.92896,29.16288",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648982031039: \"d62f1e11-c747-4f76-8cf3-90e8b9b2413c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2544730
+        "gn:id":2544730,
+        "ovtr:id":"d62f1e11-c747-4f76-8cf3-90e8b9b2413c"
     },
     "wof:country":"MA",
     "wof:geomhash":"5668a1ce07fa2ceb1e1095f2971bd481",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343276907,
-    "wof:lastmodified":1669164501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasba n'Ait Herbil",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

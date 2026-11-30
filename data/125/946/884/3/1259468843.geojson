@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.72186,31.5541,-8.68186,31.5941",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204719317387: \"68407b3f-63d0-4036-824b-ad0b2ab9ea45\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10947979
+        "gn:id":10947979,
+        "ovtr:id":"68407b3f-63d0-4036-824b-ad0b2ab9ea45"
     },
     "wof:country":"MA",
     "wof:geomhash":"d36e9c08926b6e498d2883108e29b566",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259468843,
-    "wof:lastmodified":1669158987,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Lbatma",
     "wof:parent_id":890440847,
     "wof:placetype":"locality",

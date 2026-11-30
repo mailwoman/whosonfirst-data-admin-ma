@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.95716,31.92366,-7.91716,31.96366",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8015613613693: \"98f681d8-1b56-464f-8434-40de15965691\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2552195
+        "gn:id":2552195,
+        "ovtr:id":"98f681d8-1b56-464f-8434-40de15965691"
     },
     "wof:country":"MA",
     "wof:geomhash":"5bb6990d8cac95a40d639e2e466d8084",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309722301,
-    "wof:lastmodified":1669159113,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douabat",
     "wof:parent_id":1108784803,
     "wof:placetype":"locality",

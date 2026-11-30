@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.80481,31.17829,-7.76481,31.21829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744181997180: \"1edd00fd-072c-45fa-a020-9d730a34e2d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10950438
+        "gn:id":10950438,
+        "ovtr:id":"1edd00fd-072c-45fa-a020-9d730a34e2d9"
     },
     "wof:country":"MA",
     "wof:geomhash":"c0f3af2e606b9cf3fd10f535530f8015",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277084595,
-    "wof:lastmodified":1669159493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Animiter",
     "wof:parent_id":1108784801,
     "wof:placetype":"locality",

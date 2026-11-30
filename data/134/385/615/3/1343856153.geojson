@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.91309,31.5473,-6.87309,31.5873",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8541302296558: \"b7f82eb0-0717-475e-9d85-fc1c74c571ec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11355735
+        "gn:id":11355735,
+        "ovtr:id":"b7f82eb0-0717-475e-9d85-fc1c74c571ec"
     },
     "wof:country":"MA",
     "wof:geomhash":"4b5c4e9ea141830029f13c3b26e90c02",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343856153,
-    "wof:lastmodified":1669156792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tidmamine",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.68063,31.06781,-9.64063,31.10781",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403195602069: \"ae384bc3-7758-49b9-b21b-74ca927aa6cd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10869186
+        "gn:id":10869186,
+        "ovtr:id":"ae384bc3-7758-49b9-b21b-74ca927aa6cd"
     },
     "wof:country":"MA",
     "wof:geomhash":"f237df117666d8feda8a3c70cfc0342e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210002411,
-    "wof:lastmodified":1669159060,
+    "wof:lastmodified":1796066469,
     "wof:name":"Targant",
     "wof:parent_id":890453939,
     "wof:placetype":"locality",

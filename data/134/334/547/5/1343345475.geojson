@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.18849,30.17069,-9.14849,30.21069",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745535641008: \"f499673c-b5d8-4e0e-be34-7ca353e93a83\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131051
+        "gn:id":11131051,
+        "ovtr:id":"f499673c-b5d8-4e0e-be34-7ca353e93a83"
     },
     "wof:country":"MA",
     "wof:geomhash":"c112820eddcb0c72f7913e72a40dd1db",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343345475,
-    "wof:lastmodified":1669160997,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tagounit",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.81111,30.96443,-9.77111,31.00443",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499837284533: \"1034fe92-8a2c-42d7-8703-f4dbdce8c957\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10889536
+        "gn:id":10889536,
+        "ovtr:id":"1034fe92-8a2c-42d7-8703-f4dbdce8c957"
     },
     "wof:country":"MA",
     "wof:geomhash":"4226239ade468e6a9d022402c5d27323",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343851517,
-    "wof:lastmodified":1669158753,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timzguida Ouftas",
     "wof:parent_id":890453939,
     "wof:placetype":"locality",

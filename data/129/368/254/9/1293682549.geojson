@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.26618,32.21532,-8.22618,32.25532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174494454059: \"0d4ff8ab-53ce-4254-8a84-bb34be32ca75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2553267
+        "gn:id":2553267,
+        "ovtr:id":"0d4ff8ab-53ce-4254-8a84-bb34be32ca75"
     },
     "wof:country":"MA",
     "wof:geomhash":"580776521a87f804238ad15c7f16bc16",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293682549,
-    "wof:lastmodified":1669159533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Chelhaouiyine",
     "wof:parent_id":1108784803,
     "wof:placetype":"locality",

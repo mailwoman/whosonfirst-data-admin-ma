@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.01071,34.93785,-4.97071,34.97785",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8496654578699: \"9476f3f7-7c7b-4625-9abc-39275182c756\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2543274
+        "gn:id":2543274,
+        "ovtr:id":"9476f3f7-7c7b-4625-9abc-39275182c756"
     },
     "wof:country":"MA",
     "wof:geomhash":"a545c2fd3cca89a95698755e007f883e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309722317,
-    "wof:lastmodified":1669161271,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ma'alla",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

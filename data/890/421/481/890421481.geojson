@@ -17,6 +17,12 @@
     "lbl:longitude":-3.932136,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":9.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265426313607: \"e30c93e9-1fd1-4e5d-a7d9-41fe33508cdf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":8.0,
@@ -42,6 +48,7 @@
     "wof:concordances":{
         "gn:id":2527645,
         "gp:id":1531158,
+        "ovtr:id":"e30c93e9-1fd1-4e5d-a7d9-41fe33508cdf",
         "qs_pg:id":91770
     },
     "wof:country":"MA",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":890421481,
-    "wof:lastmodified":1669164814,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tirhanim\u00eene",
     "wof:parent_id":890429097,
     "wof:placetype":"locality",

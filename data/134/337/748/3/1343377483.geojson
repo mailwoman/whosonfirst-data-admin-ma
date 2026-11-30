@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.39365,35.45799,-5.35365,35.49799",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8342688883509: \"9dec8fdd-6e1b-48df-9e31-5cb6c9370c66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2570384
+        "gn:id":2570384,
+        "ovtr:id":"9dec8fdd-6e1b-48df-9e31-5cb6c9370c66"
     },
     "wof:country":"MA",
     "wof:geomhash":"0465d0ffd8f1ad2ed3d6e64d70ffa755",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343377483,
-    "wof:lastmodified":1669161288,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dar Erraai",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

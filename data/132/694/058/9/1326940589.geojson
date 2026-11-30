@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.21835,35.01696,-5.17835,35.05696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8084583442236: \"1826af6b-42c1-48c9-bfa0-c0b190e14b74\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2555694
+        "gn:id":2555694,
+        "ovtr:id":"1826af6b-42c1-48c9-bfa0-c0b190e14b74"
     },
     "wof:country":"MA",
     "wof:geomhash":"a8a3245874c14c0e5b5126fb29b723e6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326940589,
-    "wof:lastmodified":1669161581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Bni Ouatli",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

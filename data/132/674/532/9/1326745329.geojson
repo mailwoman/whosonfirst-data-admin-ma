@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.11272,30.05079,-9.07272,30.09079",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8532694371287: \"508ed95e-0a97-4f56-9776-141e1dd5dc4b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2546198
+        "gn:id":2546198,
+        "ovtr:id":"508ed95e-0a97-4f56-9776-141e1dd5dc4b"
     },
     "wof:country":"MA",
     "wof:geomhash":"df17e53a752f4250e99ba85d89cd9993",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1326745329,
-    "wof:lastmodified":1669156258,
+    "wof:lastmodified":1796066469,
     "wof:name":"Iml El Had",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

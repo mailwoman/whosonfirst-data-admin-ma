@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.49587,35.18226,-5.45587,35.22226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487475090180: \"1cae4ca3-a16b-45c8-9f84-1c861dadb401\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2571287
+        "gn:id":2571287,
+        "ovtr:id":"1cae4ca3-a16b-45c8-9f84-1c861dadb401"
     },
     "wof:country":"MA",
     "wof:geomhash":"f211c2f24d25be13042dcc5871f93aac",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1360295705,
-    "wof:lastmodified":1669161556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Afertane",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

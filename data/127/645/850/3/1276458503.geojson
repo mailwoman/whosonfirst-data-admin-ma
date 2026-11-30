@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.2444,35.18765,-3.2044,35.22765",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8656792867817: \"19bfd961-96d5-42d8-ab66-7cc4669a3103\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2547491
+        "gn:id":2547491,
+        "ovtr:id":"19bfd961-96d5-42d8-ab66-7cc4669a3103"
     },
     "wof:country":"MA",
     "wof:geomhash":"e86258fad608fbe5db6c38907151d12b",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276458503,
-    "wof:lastmodified":1669159918,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chernlala",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

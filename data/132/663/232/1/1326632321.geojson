@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.41846,35.06796,-3.37846,35.10796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081406719280: \"9df4d15e-697d-48c9-a9e5-f0bc01615990\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11092726
+        "gn:id":11092726,
+        "ovtr:id":"9df4d15e-697d-48c9-a9e5-f0bc01615990"
     },
     "wof:country":"MA",
     "wof:geomhash":"cc6a98ee8eb419b2f412c8be07a1543c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326632321,
-    "wof:lastmodified":1669159974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ajdir Azzouz",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

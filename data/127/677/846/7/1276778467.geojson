@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.30749,35.13677,-5.26749,35.17677",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8425528474186: \"83df69ce-f6c7-44cd-887a-c8f14e19184c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2571322
+        "gn:id":2571322,
+        "ovtr:id":"83df69ce-f6c7-44cd-887a-c8f14e19184c"
     },
     "wof:country":"MA",
     "wof:geomhash":"a95266dadd97383dbb9970900b698925",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276778467,
-    "wof:lastmodified":1669161376,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gharouzim",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

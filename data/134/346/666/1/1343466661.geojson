@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.3518,35.1344,-3.3118,35.1744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8554529968532: \"4a86cb27-4d93-4389-9613-1f7e4da0e073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8472571
+        "gn:id":8472571,
+        "ovtr:id":"4a86cb27-4d93-4389-9613-1f7e4da0e073"
     },
     "wof:country":"MA",
     "wof:geomhash":"986f1c47f3bda8b5851667f7fbc9ce81",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343466661,
-    "wof:lastmodified":1669159871,
+    "wof:lastmodified":1796066469,
     "wof:name":"Barghout",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

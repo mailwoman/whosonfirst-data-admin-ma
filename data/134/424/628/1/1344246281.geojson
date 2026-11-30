@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.45054,29.85759,-9.41054,29.89759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8435237186548: \"3ba653cc-0d7b-4ea4-8302-fecb658b3e42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130363
+        "gn:id":11130363,
+        "ovtr:id":"3ba653cc-0d7b-4ea4-8302-fecb658b3e42"
     },
     "wof:country":"MA",
     "wof:geomhash":"afc2d9fa12248ca85fbfe7343a3a1ba6",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1344246281,
-    "wof:lastmodified":1669156239,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kasbat Iguiferd",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

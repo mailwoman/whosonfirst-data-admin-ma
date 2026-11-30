@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.85709,30.68906,-9.81709,30.72906",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8332815130901: \"55a19154-55bc-4a41-aca1-e1e976459021\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2564878
+        "gn:id":2564878,
+        "ovtr:id":"55a19154-55bc-4a41-aca1-e1e976459021"
     },
     "wof:country":"MA",
     "wof:geomhash":"594ed460e88c4b4f2566b80bdcbf691c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243086051,
-    "wof:lastmodified":1669160505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Idourane",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

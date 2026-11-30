@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.39291,35.48293,-5.35291,35.52293",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8087606415746: \"985e269c-1dda-4a89-8fcf-bef8edf04874\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11060571
+        "gn:id":11060571,
+        "ovtr:id":"985e269c-1dda-4a89-8fcf-bef8edf04874"
     },
     "wof:country":"MA",
     "wof:geomhash":"36800318e3eda1a9a1d9a1ada9c1149f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242586735,
-    "wof:lastmodified":1669161222,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazanine",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

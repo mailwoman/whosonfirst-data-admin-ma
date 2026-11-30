@@ -25,6 +25,12 @@
     "lbl:bbox":"-9.97908,29.66073,-9.93908,29.70073",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8334441423346: \"ef90aba6-707c-49e1-bfa5-b34f1d2f7ddf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10227513
+        "gn:id":10227513,
+        "ovtr:id":"ef90aba6-707c-49e1-bfa5-b34f1d2f7ddf"
     },
     "wof:country":"MA",
     "wof:geomhash":"72e2f43f7488a2f5d0632b34f463b1d3",
@@ -51,7 +58,7 @@
         }
     ],
     "wof:id":1277092619,
-    "wof:lastmodified":1669160704,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Boulfdail",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

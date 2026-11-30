@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.23845,30.79893,-9.19845,30.83893",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857412501234: \"81d5827d-70ad-4217-93a1-e9b830b22b32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557304
+        "gn:id":2557304,
+        "ovtr:id":"81d5827d-70ad-4217-93a1-e9b830b22b32"
     },
     "wof:country":"MA",
     "wof:geomhash":"e2637af89e09e54c55e9d15203079008",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326545009,
-    "wof:lastmodified":1669162000,
+    "wof:lastmodified":1796066469,
     "wof:name":"Arhbalou",
     "wof:parent_id":890453939,
     "wof:placetype":"locality",

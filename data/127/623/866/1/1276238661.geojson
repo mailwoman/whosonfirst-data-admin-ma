@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.30532,35.53273,-5.26532,35.57273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8082521562124: \"3a78cfc9-050a-49b1-a86d-2685cd63a5a5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2541722
+        "gn:id":2541722,
+        "ovtr:id":"3a78cfc9-050a-49b1-a86d-2685cd63a5a5"
     },
     "wof:country":"MA",
     "wof:geomhash":"c964da5abed6110b8886557320ed1cb2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1276238661,
-    "wof:lastmodified":1669161267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zellaqa",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

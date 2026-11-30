@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.22,32.22174,-5.18,32.26174",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164498984194: \"44624ad1-64a3-4d21-939f-937ddae73d13\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2558882
+        "gn:id":2558882,
+        "ovtr:id":"44624ad1-64a3-4d21-939f-937ddae73d13"
     },
     "wof:country":"MA",
     "wof:geomhash":"673fa4fbf8b2c9943b1cf7684690d8ed",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344067265,
-    "wof:lastmodified":1669157594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Yadou",
     "wof:parent_id":1108784795,
     "wof:placetype":"locality",

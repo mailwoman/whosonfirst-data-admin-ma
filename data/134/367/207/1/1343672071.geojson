@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.96235,30.2282,-7.92235,30.2682",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8838163880227: \"e044d60c-2f02-4162-a9a1-3c146b9ad9ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2556697
+        "gn:id":2556697,
+        "ovtr:id":"e044d60c-2f02-4162-a9a1-3c146b9ad9ac"
     },
     "wof:country":"MA",
     "wof:geomhash":"2c61e1982368352c72b15efd90c81002",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343672071,
-    "wof:lastmodified":1669160469,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azaghar-n-Ouzliy",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.52476,31.14964,-7.48476,31.18964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8446313487764: \"506bf27c-8d42-41d8-91e2-1ca44dbbdf62\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527367
+        "gn:id":2527367,
+        "ovtr:id":"506bf27c-8d42-41d8-91e2-1ca44dbbdf62"
     },
     "wof:country":"MA",
     "wof:geomhash":"fdca8c5a225bbf2fd74654f13884e715",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226554891,
-    "wof:lastmodified":1669157744,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tisrit",
     "wof:parent_id":1108784843,
     "wof:placetype":"locality",

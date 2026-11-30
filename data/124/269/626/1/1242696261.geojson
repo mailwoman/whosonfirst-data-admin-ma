@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.48944,30.71623,-7.44944,30.75623",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8349427369508: \"c8c61ee8-aaa0-47c5-9d88-1bc36cea7fab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2527805
+        "gn:id":2527805,
+        "ovtr:id":"c8c61ee8-aaa0-47c5-9d88-1bc36cea7fab"
     },
     "wof:country":"MA",
     "wof:geomhash":"fbf4c496b397d116289700e84988cf59",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1242696261,
-    "wof:lastmodified":1669157691,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tizouat",
     "wof:parent_id":1108784843,
     "wof:placetype":"locality",

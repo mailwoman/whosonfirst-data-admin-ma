@@ -16,6 +16,12 @@
     "lbl:bbox":"-7.34358,32.97141,-7.14358,33.17141",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8030550068881: \"329caf76-d1fa-4761-adbc-205d3078a399\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -101,6 +107,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6546108,
+        "ovtr:id":"329caf76-d1fa-4761-adbc-205d3078a399",
         "qs_pg:id":629249,
         "wd:id":"Q2294808",
         "wk:page":"Ben Ahmed"
@@ -118,7 +125,7 @@
         }
     ],
     "wof:id":890416925,
-    "wof:lastmodified":1690939081,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ben Ahmed",
     "wof:parent_id":1108784833,
     "wof:placetype":"localadmin",

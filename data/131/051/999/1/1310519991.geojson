@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.86802,30.62954,-9.82802,30.66954",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8894225824482: \"395d4a36-f9a6-44eb-aaad-80ba17035280\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -56,7 +62,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2568360
+        "gn:id":2568360,
+        "ovtr:id":"395d4a36-f9a6-44eb-aaad-80ba17035280"
     },
     "wof:country":"MA",
     "wof:geomhash":"5d1ba976ecf40956742dcf9c9a974b76",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310519991,
-    "wof:lastmodified":1669160505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tazemmourt",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

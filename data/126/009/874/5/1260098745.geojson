@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.22502,31.58888,-6.18502,31.62888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8673084537812: \"c374e31d-56af-40b3-be62-3044d4c7117f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2546169
+        "gn:id":2546169,
+        "ovtr:id":"c374e31d-56af-40b3-be62-3044d4c7117f"
     },
     "wof:country":"MA",
     "wof:geomhash":"0cd6b204a5722357a2c4b1e576272cd1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260098745,
-    "wof:lastmodified":1669157655,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imi Nirkt",
     "wof:parent_id":1108784839,
     "wof:placetype":"locality",

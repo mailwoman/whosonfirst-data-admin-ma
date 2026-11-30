@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.05411,34.9029,-5.01411,34.9429",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8091782347612: \"f1485dbd-7312-4748-8302-ba9d39caa83f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2554066
+        "gn:id":2554066,
+        "ovtr:id":"f1485dbd-7312-4748-8302-ba9d39caa83f"
     },
     "wof:country":"MA",
     "wof:geomhash":"d2a76db29626670e96bd73b06ab78e73",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310020861,
-    "wof:lastmodified":1669161257,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bou Sadoum",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

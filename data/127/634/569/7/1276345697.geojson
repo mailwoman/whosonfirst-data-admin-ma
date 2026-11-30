@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.43053,30.36191,-9.39053,30.40191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241638007287: \"afab9dae-ba00-480d-954d-b36fd0a1fc48\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2532009
+        "gn:id":2532009,
+        "ovtr:id":"afab9dae-ba00-480d-954d-b36fd0a1fc48"
     },
     "wof:country":"MA",
     "wof:geomhash":"031ad7114253f50a9c2e33f505c1b79c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276345697,
-    "wof:lastmodified":1669160984,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tadouart",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

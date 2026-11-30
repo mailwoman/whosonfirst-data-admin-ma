@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.9366,30.03078,-8.8966,30.07078",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8754054632513: \"0f4e85dd-92ff-434d-8467-07bb8ad53229\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2561213
+        "gn:id":2561213,
+        "ovtr:id":"0f4e85dd-92ff-434d-8467-07bb8ad53229"
     },
     "wof:country":"MA",
     "wof:geomhash":"7b4e4e56fcf77899d5cfd15d0dc2b896",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243464751,
-    "wof:lastmodified":1669160528,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agard-n-Taghzout",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.60012,31.01965,-6.56012,31.05965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8234570648814: \"65e3e8d2-17bc-4ba9-9639-b9938100b277\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529536
+        "gn:id":2529536,
+        "ovtr:id":"65e3e8d2-17bc-4ba9-9639-b9938100b277"
     },
     "wof:country":"MA",
     "wof:geomhash":"f889b37af204e366fe3cb9956ae8e40a",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259502041,
-    "wof:lastmodified":1669157779,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taskoukamt",
     "wof:parent_id":1108784843,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.45798,32.27252,-8.41798,32.31252",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8477290062126: \"577f191d-70e5-4502-87e9-e0429060a914\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10640879
+        "gn:id":10640879,
+        "ovtr:id":"577f191d-70e5-4502-87e9-e0429060a914"
     },
     "wof:country":"MA",
     "wof:geomhash":"6b873009e36a231ea6765297bc30d47c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343547041,
-    "wof:lastmodified":1669162247,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Amer Tizmarine",
     "wof:parent_id":1108784803,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.02881,29.76526,-8.98881,29.80526",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8794996403169: \"5dea6f2d-3fc5-44d4-a244-44fd3478018e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130514
+        "gn:id":11130514,
+        "ovtr:id":"5dea6f2d-3fc5-44d4-a244-44fd3478018e"
     },
     "wof:country":"MA",
     "wof:geomhash":"e6d76730bf4ed68ec703a62b78d2d23a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193007427,
-    "wof:lastmodified":1669160831,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tagdiycht",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

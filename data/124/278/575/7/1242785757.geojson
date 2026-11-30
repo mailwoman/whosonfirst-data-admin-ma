@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.41971,34.89108,-2.37971,34.93108",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8602215138687: \"e6c874d2-bd04-482d-bd4f-c693aa7054da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10933416
+        "gn:id":10933416,
+        "ovtr:id":"e6c874d2-bd04-482d-bd4f-c693aa7054da"
     },
     "wof:country":"MA",
     "wof:geomhash":"d30806489fd85acbf0621f0af7521970",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242785757,
-    "wof:lastmodified":1669159783,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Tizrit",
     "wof:parent_id":1108784771,
     "wof:placetype":"locality",

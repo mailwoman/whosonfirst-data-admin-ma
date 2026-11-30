@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.94903,35.11764,-5.90903,35.15764",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8691659653338: \"f0ee6c00-56ed-4b94-9e72-fdbb5fa839ce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2569942
+        "gn:id":2569942,
+        "ovtr:id":"f0ee6c00-56ed-4b94-9e72-fdbb5fa839ce"
     },
     "wof:country":"MA",
     "wof:geomhash":"0298db32cada74ea679f2155f5ebfb55",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327246391,
-    "wof:lastmodified":1669161619,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Amairer et Telik",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.40881,31.99104,-7.36881,32.03104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753597121666: \"c80a319f-0122-418e-b04e-55660a002af5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2551869
+        "gn:id":2551869,
+        "ovtr:id":"c80a319f-0122-418e-b04e-55660a002af5"
     },
     "wof:country":"MA",
     "wof:geomhash":"71ae8ce45901b2238dd26d42be3f4dae",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326448915,
-    "wof:lastmodified":1669159276,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar el Assassel",
     "wof:parent_id":1108784785,
     "wof:placetype":"locality",

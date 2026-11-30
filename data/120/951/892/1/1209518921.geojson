@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.01994,35.35458,-5.97994,35.39458",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8960131694843: \"6bd77823-e31a-4505-8537-ac533f4828ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8473454
+        "gn:id":8473454,
+        "ovtr:id":"6bd77823-e31a-4505-8537-ac533f4828ee"
     },
     "wof:country":"MA",
     "wof:geomhash":"7202261c64d659540fb2357e1029d8b1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209518921,
-    "wof:lastmodified":1669161471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Lhaj Taher",
     "wof:parent_id":1108784783,
     "wof:placetype":"locality",

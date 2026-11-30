@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.18015,35.27422,-5.14015,35.31422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555712825291: \"3c745b7e-406c-49bb-8ad3-7d98c23649ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2530254
+        "gn:id":2530254,
+        "ovtr:id":"3c745b7e-406c-49bb-8ad3-7d98c23649ae"
     },
     "wof:country":"MA",
     "wof:geomhash":"e036a3369189410f3ce5035ebb31b3df",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293303071,
-    "wof:lastmodified":1669161569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Tamsasnout",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

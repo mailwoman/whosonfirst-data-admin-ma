@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.9504,35.09422,-5.9104,35.13422",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8834060281453: \"53670608-2220-4e5e-a504-545702d76b09\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10933488
+        "gn:id":10933488,
+        "ovtr:id":"53670608-2220-4e5e-a504-545702d76b09"
     },
     "wof:country":"MA",
     "wof:geomhash":"55baf3e1097707b93d49795faf7f1ab4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226051783,
-    "wof:lastmodified":1669161392,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Salem",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.82455,30.53317,-7.78455,30.57317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440826579002: \"2c108c6b-e2b0-4105-8132-16f9f9ec62e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2558257
+        "gn:id":2558257,
+        "ovtr:id":"2c108c6b-e2b0-4105-8132-16f9f9ec62e2"
     },
     "wof:country":"MA",
     "wof:geomhash":"5f1d8d7699357945a1863f98b3910f43",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276673037,
-    "wof:lastmodified":1669160698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ammassane",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

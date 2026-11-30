@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.33921,31.69414,-8.29921,31.73414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824679352812: \"d9f1b310-5d91-4de0-b0ce-a9df95a31590\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2526208
+        "gn:id":2526208,
+        "ovtr:id":"d9f1b310-5d91-4de0-b0ce-a9df95a31590"
     },
     "wof:country":"MA",
     "wof:geomhash":"996889d05fa80d601a39e92457cf42b2",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343369199,
-    "wof:lastmodified":1669162259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaouiat Echarradi",
     "wof:parent_id":1108784829,
     "wof:placetype":"locality",

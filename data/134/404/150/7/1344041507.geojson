@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.18939,30.02262,-9.14939,30.06262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8922290154642: \"0df70971-5cc7-4027-92ed-1c455bdd829e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131187
+        "gn:id":11131187,
+        "ovtr:id":"0df70971-5cc7-4027-92ed-1c455bdd829e"
     },
     "wof:country":"MA",
     "wof:geomhash":"0864b60dacc97d966f246bdaa4dcfdcd",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1344041507,
-    "wof:lastmodified":1669156232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ifessassem",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

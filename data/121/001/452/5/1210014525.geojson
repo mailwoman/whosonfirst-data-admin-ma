@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.85537,31.49478,-6.81537,31.53478",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448697732258: \"8cbb9c2c-5337-4d1e-9fc9-0b774d80c46e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11355847
+        "gn:id":11355847,
+        "ovtr:id":"8cbb9c2c-5337-4d1e-9fc9-0b774d80c46e"
     },
     "wof:country":"MA",
     "wof:geomhash":"cf0708592cfdd5d4d3ead7c6d44f1ad9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1210014525,
-    "wof:lastmodified":1669156590,
+    "wof:lastmodified":1796066469,
     "wof:name":"Assammar",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.76731,30.84901,-9.72731,30.88901",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8648373793583: \"d8db55f0-307c-4cd6-9bfc-5f24632d0eeb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2568236
+        "gn:id":2568236,
+        "ovtr:id":"d8db55f0-307c-4cd6-9bfc-5f24632d0eeb"
     },
     "wof:country":"MA",
     "wof:geomhash":"bbd8019805fff08c4564e17ae2d18cb3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293108977,
-    "wof:lastmodified":1669161082,
+    "wof:lastmodified":1796066469,
     "wof:name":"Id Baroud",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.51213,30.42414,-9.47213,30.46414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8821156824904: \"901c0088-0850-46de-83cc-836f58cc9cae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10375241
+        "gn:id":10375241,
+        "ovtr:id":"901c0088-0850-46de-83cc-836f58cc9cae"
     },
     "wof:country":"MA",
     "wof:geomhash":"b974455abc0b1d8aa49a15ea6b83e60f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310094671,
-    "wof:lastmodified":1669161095,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Alla",
     "wof:parent_id":890429099,
     "wof:placetype":"locality",

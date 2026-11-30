@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.30999,30.85258,-6.26999,30.89258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8442787530841: \"556c7ae4-f7ba-419f-a5ed-db265775b3ee\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10960380
+        "gn:id":10960380,
+        "ovtr:id":"556c7ae4-f7ba-419f-a5ed-db265775b3ee"
     },
     "wof:country":"MA",
     "wof:geomhash":"58af4b6215d20a992b8bb098a6327541",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276216815,
-    "wof:lastmodified":1669157686,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imi-n-Tiguiza",
     "wof:parent_id":890424149,
     "wof:placetype":"locality",

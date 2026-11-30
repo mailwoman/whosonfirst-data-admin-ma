@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.78598,32.17647,-6.74598,32.21647",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8481788947604: \"1ef90345-fd50-48fd-9e6b-3a453b30f751\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2529737
+        "gn:id":2529737,
+        "ovtr:id":"1ef90345-fd50-48fd-9e6b-3a453b30f751"
     },
     "wof:country":"MA",
     "wof:geomhash":"3e9267b4fa38f8990ea0dd40c727e642",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343357875,
-    "wof:lastmodified":1669156736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Takhsayt",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

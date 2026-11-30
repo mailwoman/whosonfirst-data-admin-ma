@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.41744,29.9436,-9.37744,29.9836",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848129573706: \"f5904759-dcb7-49ad-9fd2-b4c1973bd840\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2558978
+        "gn:id":2558978,
+        "ovtr:id":"f5904759-dcb7-49ad-9fd2-b4c1973bd840"
     },
     "wof:country":"MA",
     "wof:geomhash":"e5ffb9f3a4a7e4e4d7274abc07a8926c",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310420675,
-    "wof:lastmodified":1669161058,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Taleb Brahim",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

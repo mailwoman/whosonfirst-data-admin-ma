@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.57352,29.35982,-9.53352,29.39982",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8363202677831: \"27843626-103d-4698-90f9-9414f32cec27\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557878
+        "gn:id":2557878,
+        "ovtr:id":"27843626-103d-4698-90f9-9414f32cec27"
     },
     "wof:country":"MA",
     "wof:geomhash":"dc5f432fdbdaff8cd7cf53e8662101cf",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1293219057,
-    "wof:lastmodified":1669158578,
+    "wof:lastmodified":1796066469,
     "wof:name":"Anamer Ouznag",
     "wof:parent_id":1108784841,
     "wof:placetype":"locality",

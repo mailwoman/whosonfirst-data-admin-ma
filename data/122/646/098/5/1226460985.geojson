@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.65405,31.08441,-6.61405,31.12441",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8957441750841: \"206caad0-a874-4a58-b76d-8e6d675c0e88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2559241
+        "gn:id":2559241,
+        "ovtr:id":"206caad0-a874-4a58-b76d-8e6d675c0e88"
     },
     "wof:country":"MA",
     "wof:geomhash":"073fe10521f1db29a8e836862ab3deea",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226460985,
-    "wof:lastmodified":1669157671,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Oumzar",
     "wof:parent_id":1108784843,
     "wof:placetype":"locality",

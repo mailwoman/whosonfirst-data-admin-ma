@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.64653,33.09093,-8.60653,33.13093",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8703066674370: \"f80dd6a4-6fd2-4eda-a8ff-88c3e9a315bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2551314
+        "gn:id":2551314,
+        "ovtr:id":"f80dd6a4-6fd2-4eda-a8ff-88c3e9a315bf"
     },
     "wof:country":"MA",
     "wof:geomhash":"bc706a173d60b832dfd2171d577d6037",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293875795,
-    "wof:lastmodified":1669157407,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Zid",
     "wof:parent_id":890445399,
     "wof:placetype":"locality",

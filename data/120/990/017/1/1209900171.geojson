@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.16862,30.02596,-9.12862,30.06596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8479953263629: \"db6ad54d-0801-4839-a807-60fc3e2fa02d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131185
+        "gn:id":11131185,
+        "ovtr:id":"db6ad54d-0801-4839-a807-60fc3e2fa02d"
     },
     "wof:country":"MA",
     "wof:geomhash":"b477867bed41ad058b1919a62ebb2952",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209900171,
-    "wof:lastmodified":1669160845,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taguennza",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

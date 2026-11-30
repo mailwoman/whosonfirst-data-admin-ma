@@ -26,6 +26,12 @@
     "lbl:bbox":"-8.01032,29.94653,-7.97032,29.98653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8448108030542: \"af6e7db4-c207-402e-94f2-db9cb424e45d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2548969
+        "gn:id":2548969,
+        "ovtr:id":"af6e7db4-c207-402e-94f2-db9cb424e45d"
     },
     "wof:country":"MA",
     "wof:geomhash":"52a56a795c5d7d5411d0a57915746e12",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1226766093,
-    "wof:lastmodified":1669164500,
+    "wof:lastmodified":1796066469,
     "wof:name":"Fedoukes",
     "wof:parent_id":890453851,
     "wof:placetype":"locality",

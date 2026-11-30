@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.94835,35.11867,-5.90835,35.15867",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8743598650086: \"c3d2ac6d-54dc-48bb-ad1e-461c85e65e2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2550791
+        "gn:id":2550791,
+        "ovtr:id":"c3d2ac6d-54dc-48bb-ad1e-461c85e65e2e"
     },
     "wof:country":"MA",
     "wof:geomhash":"31a54e82c5d16b64e1245620e7750eab",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243187255,
-    "wof:lastmodified":1669161569,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Amair el Kouhal",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

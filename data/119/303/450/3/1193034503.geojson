@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.62243,35.50736,-5.58243,35.54736",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8159818946822: \"fcc2ba54-029c-43e8-a9f2-37c71ae246db\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2570671
+        "gn:id":2570671,
+        "ovtr:id":"fcc2ba54-029c-43e8-a9f2-37c71ae246db"
     },
     "wof:country":"MA",
     "wof:geomhash":"49d1f375b27bc3aacc9f9eb43f3244e1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1193034503,
-    "wof:lastmodified":1669161444,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Ahourchane Lfoqiya",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

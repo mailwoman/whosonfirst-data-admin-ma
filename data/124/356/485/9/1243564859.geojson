@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.86021,35.01298,-5.82021,35.05298",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8581450011043: \"4544a634-d7a4-4f9a-86ab-e6e9e0b72676\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2570327
+        "gn:id":2570327,
+        "ovtr:id":"4544a634-d7a4-4f9a-86ab-e6e9e0b72676"
     },
     "wof:country":"MA",
     "wof:geomhash":"ebf78c274dde05023032cfc797173cc9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243564859,
-    "wof:lastmodified":1669161574,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Soultane",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

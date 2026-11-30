@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.33044,30.11759,-9.29044,30.15759",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027395648185: \"688438e4-49e8-4958-9d03-6813dc02fde7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10945617
+        "gn:id":10945617,
+        "ovtr:id":"688438e4-49e8-4958-9d03-6813dc02fde7"
     },
     "wof:country":"MA",
     "wof:geomhash":"dfdbaeab0f196fd4bbeb0ae8ddb6f6e2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310685169,
-    "wof:lastmodified":1669162011,
+    "wof:lastmodified":1796066469,
     "wof:name":"Imzilne",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.00501,35.49761,-5.96501,35.53761",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8412877047839: \"d0124dfc-64a5-4b5a-bc29-949853c12601\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11059088
+        "gn:id":11059088,
+        "ovtr:id":"d0124dfc-64a5-4b5a-bc29-949853c12601"
     },
     "wof:country":"MA",
     "wof:geomhash":"6c47f0ae97c6b141f6f08a2cb501c256",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1309721161,
-    "wof:lastmodified":1669161389,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Mehd",
     "wof:parent_id":1108784783,
     "wof:placetype":"locality",

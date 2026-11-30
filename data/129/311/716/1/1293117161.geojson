@@ -26,6 +26,12 @@
     "lbl:bbox":"-7.83803,30.40961,-7.79803,30.44961",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8241045148555: \"9ef11d9c-7eeb-428f-bf24-c76475570edf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2561922
+        "gn:id":2561922,
+        "ovtr:id":"9ef11d9c-7eeb-428f-bf24-c76475570edf"
     },
     "wof:country":"MA",
     "wof:geomhash":"1598af19457aa3a93877f851fa99ae6e",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293117161,
-    "wof:lastmodified":1669161135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Adardor",
     "wof:parent_id":890445395,
     "wof:placetype":"locality",

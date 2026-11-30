@@ -18,6 +18,12 @@
     "lbl:longitude":-2.36215,
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8092496661427: \"98a05717-7d5c-4649-a332-ee2d9170db18\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":9.0,
@@ -55,6 +61,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6545977,
+        "ovtr:id":"98a05717-7d5c-4649-a332-ee2d9170db18",
         "qs_pg:id":629120
     },
     "wof:country":"MA",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1125319719,
-    "wof:lastmodified":1669159683,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sidi Sliman Echchara",
     "wof:parent_id":1108784771,
     "wof:placetype":"localadmin",

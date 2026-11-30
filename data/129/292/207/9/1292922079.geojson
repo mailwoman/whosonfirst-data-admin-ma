@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.69,29.79,-5.65,29.83",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8231482302522: \"7b3c4505-c1b6-45af-b8e0-3ccf694a7125\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2539919
+        "gn:id":2539919,
+        "ovtr:id":"7b3c4505-c1b6-45af-b8e0-3ccf694a7125"
     },
     "wof:country":"MA",
     "wof:geomhash":"8c8811714643e8567a33a039729cd9d5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292922079,
-    "wof:lastmodified":1669157680,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Driss",
     "wof:parent_id":890424149,
     "wof:placetype":"locality",

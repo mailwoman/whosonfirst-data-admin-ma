@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.07024,30.00998,-9.03024,30.04998",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8888162457605: \"ce755d3a-ea55-4010-83ba-6cf7afb40d00\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11131358
+        "gn:id":11131358,
+        "ovtr:id":"ce755d3a-ea55-4010-83ba-6cf7afb40d00"
     },
     "wof:country":"MA",
     "wof:geomhash":"2b5b6cb54a01aeb74a4ccd9f2c93cea7",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1293373963,
-    "wof:lastmodified":1669156252,
+    "wof:lastmodified":1796066469,
     "wof:name":"Azour n'Ali",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-2.96456,35.08025,-2.92456,35.12025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428058067134: \"b38c01f0-875f-4d0c-8fe5-1256d6d1f188\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10961445
+        "gn:id":10961445,
+        "ovtr:id":"b38c01f0-875f-4d0c-8fe5-1256d6d1f188"
     },
     "wof:country":"MA",
     "wof:geomhash":"5b2562b324f4ddfd133a417236e03f7f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1260286661,
-    "wof:lastmodified":1669159788,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Lharcha",
     "wof:parent_id":890455271,
     "wof:placetype":"locality",

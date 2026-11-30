@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.39719,35.18775,-5.35719,35.22775",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8634202115755: \"7cfb89a0-9bd3-40b3-ab46-52ab14968d66\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2557113
+        "gn:id":2557113,
+        "ovtr:id":"7cfb89a0-9bd3-40b3-ab46-52ab14968d66"
     },
     "wof:country":"MA",
     "wof:geomhash":"6dac8dd74421c0851ae968444e49fd88",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1193026201,
-    "wof:lastmodified":1669161232,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asahadene",
     "wof:parent_id":890453883,
     "wof:placetype":"locality",

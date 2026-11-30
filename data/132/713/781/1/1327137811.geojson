@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.68112,34.98381,-5.64112,35.02381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8865861770719: \"dfb22f88-d03d-4ac2-a2d6-150bb442e343\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10933872
+        "gn:id":10933872,
+        "ovtr:id":"dfb22f88-d03d-4ac2-a2d6-150bb442e343"
     },
     "wof:country":"MA",
     "wof:geomhash":"aed47cf86ae305263a3f5e7711798f4d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327137811,
-    "wof:lastmodified":1669161597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Douar Dlim Laghmiq",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

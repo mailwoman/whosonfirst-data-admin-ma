@@ -26,6 +26,12 @@
     "lbl:bbox":"-3.27243,35.16956,-3.23243,35.20956",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8550739939564: \"679a08ad-88ca-4c78-8d74-b8f3b33cb47b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8471846
+        "gn:id":8471846,
+        "ovtr:id":"679a08ad-88ca-4c78-8d74-b8f3b33cb47b"
     },
     "wof:country":"MA",
     "wof:geomhash":"68fd21612cd03d898011949dc9775a22",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259695659,
-    "wof:lastmodified":1669160007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ibn Issatene",
     "wof:parent_id":1108784779,
     "wof:placetype":"locality",

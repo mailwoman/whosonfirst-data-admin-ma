@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.37471,30.66619,-6.33471,30.70619",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8857634241347: \"13b2b96e-1f5f-4db5-87a1-353325adfb29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10923338
+        "gn:id":10923338,
+        "ovtr:id":"13b2b96e-1f5f-4db5-87a1-353325adfb29"
     },
     "wof:country":"MA",
     "wof:geomhash":"7c8e9c2dd5bc8937d342de76157017ce",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226630973,
-    "wof:lastmodified":1669157684,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zaouit n Sidi-Bou Mediane",
     "wof:parent_id":890424149,
     "wof:placetype":"locality",

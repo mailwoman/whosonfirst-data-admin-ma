@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.0857,29.43193,-9.0457,29.47193",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8164532210111: \"667d55b7-3721-4875-a774-832f1de6398f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2531430
+        "gn:id":2531430,
+        "ovtr:id":"667d55b7-3721-4875-a774-832f1de6398f"
     },
     "wof:country":"MA",
     "wof:geomhash":"eeabce1d9c29a37d24dd2daa4195e7f1",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310124383,
-    "wof:lastmodified":1669161043,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tahouaouat",
     "wof:parent_id":890428801,
     "wof:placetype":"locality",

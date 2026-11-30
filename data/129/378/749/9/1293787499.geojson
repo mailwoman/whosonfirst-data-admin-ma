@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.54178,35.40612,-5.50178,35.44612",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315295282592: \"1e6d56bd-e506-4b18-ad23-c10f78560d47\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11043608
+        "gn:id":11043608,
+        "ovtr:id":"1e6d56bd-e506-4b18-ad23-c10f78560d47"
     },
     "wof:country":"MA",
     "wof:geomhash":"4b3c551c36811b12706d99b45daa7056",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293787499,
-    "wof:lastmodified":1669161350,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bouarcha",
     "wof:parent_id":890421483,
     "wof:placetype":"locality",

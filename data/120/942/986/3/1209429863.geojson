@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.14688,34.95633,-6.10688,34.99633",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8353446044055: \"1e8f4cf5-6f1f-4ccb-9ff6-205e723fd737\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2551459
+        "gn:id":2551459,
+        "ovtr:id":"1e8f4cf5-6f1f-4ccb-9ff6-205e723fd737"
     },
     "wof:country":"MA",
     "wof:geomhash":"e8ecaeeec1a77a8c42fd27f29219f90c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209429863,
-    "wof:lastmodified":1669160174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oulad Bouazza",
     "wof:parent_id":890427533,
     "wof:placetype":"locality",

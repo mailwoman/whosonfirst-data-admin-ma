@@ -26,6 +26,12 @@
     "lbl:bbox":"-5.70008,35.15713,-5.66008,35.19713",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670390172239: \"8fbe590e-c10f-4186-a5c6-af831deb7c39\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2528139
+        "gn:id":2528139,
+        "ovtr:id":"8fbe590e-c10f-4186-a5c6-af831deb7c39"
     },
     "wof:country":"MA",
     "wof:geomhash":"35e6e99c2f20102277b0d2175d8f9cc3",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310611299,
-    "wof:lastmodified":1669161283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Timeslane",
     "wof:parent_id":890422513,
     "wof:placetype":"locality",

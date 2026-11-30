@@ -26,6 +26,12 @@
     "lbl:bbox":"-6.46038,31.63408,-6.42038,31.67408",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293814168714: \"43ab7efe-51ed-474b-a31a-801262957258\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2561215
+        "gn:id":2561215,
+        "ovtr:id":"43ab7efe-51ed-474b-a31a-801262957258"
     },
     "wof:country":"MA",
     "wof:geomhash":"2ebf02cf85cc7f7838c598f35e9db7bc",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226360825,
-    "wof:lastmodified":1669156633,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aguerd n'Ouzrou",
     "wof:parent_id":1108784827,
     "wof:placetype":"locality",

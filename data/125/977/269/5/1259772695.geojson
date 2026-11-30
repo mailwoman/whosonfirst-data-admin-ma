@@ -26,6 +26,12 @@
     "lbl:bbox":"-9.20723,30.16231,-9.16723,30.20231",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413150687869: \"05d5c5c4-3f26-45ed-a57f-a639861a63d7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11130956
+        "gn:id":11130956,
+        "ovtr:id":"05d5c5c4-3f26-45ed-a57f-a639861a63d7"
     },
     "wof:country":"MA",
     "wof:geomhash":"8c2e4f42e720c128d9fc33e290050a39",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1259772695,
-    "wof:lastmodified":1669156280,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ait Haiki",
     "wof:parent_id":1108784831,
     "wof:placetype":"locality",
